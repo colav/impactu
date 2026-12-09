@@ -21,7 +21,7 @@ Identificadores del producto en otros sistemas (DOI, identificador de OpenAlex, 
 
 ## Qué se publica
 
-- Solo se publican las fuentes de identificadores revisadas como públicas.
+- Solo se publican identificadores de fuentes revisadas como públicas; la lista está en la descarga completa.
 - Las columnas marcadas «No se publica» no están en las descargas completas.
 
 [Volver a las tablas](README.md) · [Entidades](../er_general.md)

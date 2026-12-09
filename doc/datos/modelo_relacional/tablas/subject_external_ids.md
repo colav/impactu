@@ -18,4 +18,8 @@ Identificadores de la materia en otros sistemas.
 
 - `subject_id` une con `subject_id` de [`subjects`](subjects.md).
 
+## Qué se publica
+
+- Solo se publican identificadores de fuentes revisadas como públicas; la lista está en la descarga completa.
+
 [Volver a las tablas](README.md) · [Entidades](../er_general.md)
