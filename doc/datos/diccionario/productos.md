@@ -1,0 +1,109 @@
+# Productos
+
+Artículos, libros, capítulos, tesis y otros productos de investigación. Cada fila es un producto.
+
+Cada archivo se identifica con la clave `work_id`. Las columnas de la tabla de abajo llevan el mismo nombre que verá en el archivo CSV.
+
+## Archivos de descarga
+
+| Archivo | Qué contiene |
+|---|---|
+| `impactu_productos_<filtros>_<fecha>.csv` | Una fila por registro de «Productos». |
+| `impactu_productos_work_authors_<filtros>_<fecha>.csv` | Autores de cada producto, en el orden en que aparecen. Una fila por producto y autor. Se une con el archivo principal por `work_id`. |
+| `impactu_productos_work_author_affiliations_<filtros>_<fecha>.csv` | Instituciones o grupos de cada autor en cada producto. Una fila por producto, autor e institución; un autor puede tener varias. Se une con el archivo principal por `work_id`. |
+| `impactu_productos_work_types_<filtros>_<fecha>.csv` | Tipo de producto según cada clasificación (por ejemplo artículo, libro o capítulo). Se une con el archivo principal por `work_id`. |
+| `impactu_productos_work_topics_<filtros>_<fecha>.csv` | Tópicos con los que se clasifica cada producto. Se une con el archivo principal por `work_id`. |
+
+`<filtros>` y `<fecha>` los pone el visor: los filtros que usó y la fecha de corte de los datos.
+
+## Archivo principal: `impactu_productos_<filtros>_<fecha>.csv`
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `work_id` | ID ImpactU | identificador | Identificador ImpactU del producto. Es la llave para unir con las tablas relacionadas (autores, tópicos, tipos…). |  |
+| `title` | Título | texto | Título del registro; la descarga lo incluye siempre. |  |
+| `year_published` | Año de publicación | número entero | Año de publicación. | `2020` |
+| `date_published` | Fecha de publicación | fecha | Fecha de publicación, cuando la fuente la informa completa. | `2020-05-17` |
+| `doi` | DOI | texto | DOI del producto (identificador internacional de objetos digitales). | `10.0000/ejemplo.2020.001` |
+| `source_name` | Revista o fuente | texto | Nombre de la revista o fuente donde se publicó. | `Revista de Ejemplo` |
+| `source_id` | ID de la fuente | identificador | Identificador ImpactU de la revista o fuente. Sirve para unir con el tema Fuentes. |  |
+| `publisher_name` | Editorial | texto | Nombre de la editorial. |  |
+| `volume` | Volumen | texto | Volumen de la revista. |  |
+| `issue` | Número | texto | Número de la revista. |  |
+| `pages` | Páginas | texto | Páginas, por ejemplo «45-60». | `45-60` |
+| `book_title` | Título del libro | texto | Título del libro, para capítulos. |  |
+| `is_open_access` | Acceso abierto | sí/no (true/false) | Indica si está disponible en acceso abierto. | `true` |
+| `oa_status` | Tipo de acceso abierto | texto | Tipo de acceso abierto (por ejemplo oro, verde, híbrido o cerrado). |  |
+| `oa_url` | Enlace de acceso abierto | texto | Enlace donde se puede leer el producto en acceso abierto. |  |
+| `author_count` | Número de autores | número entero | Número de autores registrados. | `12` |
+| `citations_count_openalex` | Citas (OpenAlex) | número entero | Número de citas según OpenAlex. | `12` |
+| `citations_count_scholar` | Citas (Google Scholar) | número entero | Número de citas según Google Scholar. | `12` |
+| `references_count` | Referencias | número entero | Número de referencias bibliográficas que cita el producto. | `12` |
+| `is_thesis` | Es tesis | sí/no (true/false) | Indica si el producto es una tesis. | `true` |
+| `apc_paid_value_usd` | APC pagado (USD) | número decimal | Valor pagado por cargos de procesamiento de artículo (APC), en dólares. | `0.85` |
+| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `keywords` | Palabras clave | lista de valores | Palabras clave. | `(varios valores)` |
+| `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
+
+## Tabla relacionada: `impactu_productos_work_authors_<filtros>_<fecha>.csv`
+
+Autores de cada producto, en el orden en que aparecen. Una fila por producto y autor.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `work_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Productos» al que pertenece la fila. Une con la columna work_id del archivo principal. |  |
+| `position` | Orden | número entero | Lugar del autor en la lista de autores del producto. 1 es el primero. | `1` |
+| `full_name` | Autor | texto | Nombre del autor tal como aparece en el producto. | `María Pérez Ejemplo` |
+| `person_id` | ID de la persona | identificador | Identificador ImpactU del autor. Sirve para unir con el tema Personas. Puede estar vacío si el autor no se pudo identificar. |  |
+| `role` | Rol | texto | Papel de la persona (por ejemplo autor, inventor o participante), si la fuente lo informa. |  |
+
+## Tabla relacionada: `impactu_productos_work_author_affiliations_<filtros>_<fecha>.csv`
+
+Instituciones o grupos de cada autor en cada producto. Una fila por producto, autor e institución; un autor puede tener varias.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `work_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Productos» al que pertenece la fila. Une con la columna work_id del archivo principal. |  |
+| `position` | Orden del autor | número entero | Lugar del autor en la lista de autores del producto. Une esta fila con la misma posición en «autores». | `1` |
+| `person_id` | ID de la persona | identificador | Identificador ImpactU de la persona. Sirve para unir con el tema Personas. |  |
+| `affiliation_id` | ID de la afiliación | identificador | Identificador ImpactU de la institución o el grupo. Sirve para unir con el tema Instituciones y grupos. |  |
+| `affiliation_name` | Afiliación | texto | Nombre de la institución o el grupo, tal como aparece en el producto. |  |
+
+## Tabla relacionada: `impactu_productos_work_types_<filtros>_<fecha>.csv`
+
+Tipo de producto según cada clasificación (por ejemplo artículo, libro o capítulo).
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `work_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Productos» al que pertenece la fila. Une con la columna work_id del archivo principal. |  |
+| `source` | Clasificación | texto | Clasificación que asigna el tipo (por ejemplo OpenAlex o Minciencias). |  |
+| `type` | Tipo | texto | Tipo de producto en esa clasificación. | `article` |
+| `level` | Nivel | número entero | Nivel dentro de la jerarquía de la clasificación (0 es el más general). | `1` |
+
+## Tabla relacionada: `impactu_productos_work_topics_<filtros>_<fecha>.csv`
+
+Tópicos con los que se clasifica cada producto.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `work_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Productos» al que pertenece la fila. Une con la columna work_id del archivo principal. |  |
+| `topic_id` | Tópico (ID) | identificador | Identificador del tópico. Sirve para unir con el tema Tópicos. |  |
+| `score` | Puntaje | número decimal | Puntaje de relación con el tópico, entre 0 y 1. Mientras más alto, más fuerte la relación. | `0.85` |
+| `is_primary` | Principal | sí/no (true/false) | Indica si es el tópico principal (true) o uno secundario (false). | `true` |
+| `name` | Tópico | texto | Nombre del tópico. |  |
+| `field_name` | Campo | texto | Campo al que pertenece el tópico. |  |
+| `domain_name` | Dominio | texto | Dominio (nivel más general) al que pertenece el tópico. |  |
+
+## Columnas que solo sirven para filtrar
+
+Se pueden usar en los filtros del visor, pero no salen como columnas del archivo principal.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `affiliation_id` | Institución o grupo de un autor (ID) | identificador | Filtro: productos con al menos un autor en esa institución o grupo. No aparece como columna en la descarga. |  |
+| `state` | Departamento o estado de la institución de un autor | texto | Filtro: departamento o estado de la institución de algún autor. No aparece como columna en la descarga. |  |
+| `city` | Ciudad de la institución de un autor | texto | Filtro: ciudad de la institución de algún autor. No aparece como columna en la descarga. |  |
+
+Los ejemplos son inventados, solo muestran la forma del dato.
+
+[Volver al diccionario](README.md) · [Guía de descargas](../guia_descargas.md)
