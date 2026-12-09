@@ -10,6 +10,7 @@ ImpactU integra datos de varias fuentes y los unifica en un solo identificador p
 - **ORCID**: identificadores de personas y sus productos.
 - **ROR**: identificadores de instituciones.
 - **DOAJ, Scimago y Publindex**: información de revistas (acceso abierto, cuartiles, clasificación).
+- **Lens (patentes)**: patentes.
 - **Repositorios institucionales** (DSpace) y sistemas de información de las universidades, como SIIU.
 
 En cada tabla, la columna «Fuente» (o «Fuentes de datos») indica de qué fuente viene cada registro. Un mismo producto puede venir de varias fuentes: ImpactU las junta y conserva el origen de cada dato.
