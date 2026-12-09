@@ -1,0 +1,37 @@
+# Datos abiertos de ImpactU
+
+ImpactU integra información sobre la investigación en Colombia: productos (artículos, libros, tesis…), personas, instituciones y grupos, revistas y otras fuentes, proyectos, patentes y eventos. Esta carpeta explica **qué datos hay, cómo se relacionan y cómo usarlos**. Está pensada para investigadores, analistas y gestores que consultan o descargan los datos; no hace falta saber programar.
+
+## Cómo consultar y descargar
+
+1. Entre a la sección **Datos** del sitio web de ImpactU. Verá una tabla por tema (Productos, Personas, Instituciones y grupos, Fuentes, Proyectos, Patentes, Tópicos y Eventos).
+2. Use los **filtros** y el menú **Columnas** para quedarse con lo que le interesa.
+3. Pulse **Descargar CSV**. El archivo se abre en Excel, Power BI, R, Python o cualquier programa de hojas de cálculo.
+4. Si necesita más detalle (por ejemplo, todos los autores de los productos que filtró), descargue también las **tablas relacionadas** y únalas por las claves de ImpactU. La [guía de descargas](guia_descargas.md) lo explica paso a paso.
+
+Arriba de cada tabla el visor muestra «Datos al …»: es la fecha de corte de la versión que está viendo.
+
+## Índice
+
+| Documento | Para qué sirve |
+|---|---|
+| [Entidades y cómo se relacionan](entidades.md) | Las ocho entidades, sus claves (`work_id`, `person_id`…) y un diagrama de sus relaciones |
+| [Diccionario de datos](diccionario/README.md) | Qué significa cada columna de cada archivo descargable, con ejemplos inventados |
+| [Modelo relacional completo](modelo_relacional/README.md) | Todas las tablas públicas y sus columnas, con diagramas de relaciones; útil para consultas y para Power BI |
+| [Guía de descargas](guia_descargas.md) | Descargar con filtros, unir tablas en Excel y Power BI, ejemplo «productos de Medellín y sus autores», topes de descarga |
+| [Fuentes, cobertura y limitaciones](fuentes_y_limitaciones.md) | De dónde salen los datos, qué no se publica y por qué, y qué tener en cuenta al interpretar las cifras |
+| [Versiones de los datos](versiones.md) | Fecha de corte vigente, cantidad de registros y cambios entre versiones |
+
+## Licencia
+
+Los datos y esta documentación se publican con la licencia **[Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)**: puede copiarlos, redistribuirlos y adaptarlos, incluso con fines comerciales, siempre que dé el crédito correspondiente.
+
+**Los datos sensibles no se publican**: ni documentos de identidad, ni datos de contacto, ni otros datos personales sensibles. Lo que sí se publica viene de fuentes públicas (ver [Fuentes, cobertura y limitaciones](fuentes_y_limitaciones.md)). Si encuentra un dato que no debería estar publicado, avise al equipo de ImpactU.
+
+## Cómo citar
+
+Atribución sugerida:
+
+> Datos de ImpactU, CoLaV – Universidad de Antioquia, CC BY 4.0, versión de los datos *AAAA-MM-DD* (fecha de corte).
+
+Use la fecha de corte que figura en el visor y en el nombre de los archivos, porque las cifras cambian de una versión a otra. Si cita la documentación, agregue la dirección: https://github.com/colav/impactu/tree/main/doc/datos

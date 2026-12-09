@@ -1,0 +1,98 @@
+# Fuentes (revistas y otras)
+
+Revistas, repositorios y demás fuentes donde se publican los productos. Cada fila es una fuente.
+
+Cada archivo se identifica con la clave `source_id`. Las columnas de la tabla de abajo llevan el mismo nombre que verá en el archivo CSV.
+
+## Archivos de descarga
+
+| Archivo | Qué contiene |
+|---|---|
+| `impactu_fuentes_<filtros>_<fecha>.csv` | Una fila por registro de «Fuentes (revistas y otras)». |
+| `impactu_fuentes_source_external_ids_<filtros>_<fecha>.csv` | Identificadores de la fuente en otros sistemas (por ejemplo ISSN). Se une con el archivo principal por `source_id`. |
+| `impactu_fuentes_source_types_<filtros>_<fecha>.csv` | Tipo de fuente (revista, repositorio, libro…). Se une con el archivo principal por `source_id`. |
+| `impactu_fuentes_source_licenses_<filtros>_<fecha>.csv` | Licencias con las que la fuente publica sus contenidos. Se une con el archivo principal por `source_id`. |
+| `impactu_fuentes_source_rankings_<filtros>_<fecha>.csv` | Clasificaciones de la fuente en índices como Scimago o Publindex, por categoría y período. Se une con el archivo principal por `source_id`. |
+| `impactu_fuentes_source_external_urls_<filtros>_<fecha>.csv` | Enlaces de la fuente (por ejemplo su sitio web). Se une con el archivo principal por `source_id`. |
+
+`<filtros>` y `<fecha>` los pone el visor: los filtros que usó y la fecha de corte de los datos.
+
+## Archivo principal: `impactu_fuentes_<filtros>_<fecha>.csv`
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU de la fuente. Es la llave para unir con las tablas relacionadas y con «Productos». |  |
+| `title` | Título | texto | Título del registro; la descarga lo incluye siempre. |  |
+| `name` | Nombre | texto | Nombre de la revista o fuente. | `Revista de Ejemplo` |
+| `publisher_name` | Editorial | texto | Nombre de la editorial. | `Editorial de Ejemplo` |
+| `publisher_country_code` | País de la editorial | texto | País de la editorial, con el código de dos letras. |  |
+| `is_open_access` | Acceso abierto | sí/no (true/false) | Indica si está disponible en acceso abierto. | `true` |
+| `oa_status` | Tipo de acceso abierto | texto | Tipo de acceso abierto (por ejemplo oro, verde, híbrido o cerrado). |  |
+| `is_diamond` | Diamante | sí/no (true/false) | Indica si es de acceso abierto «diamante» (sin costo para autores ni lectores). | `true` |
+| `scimago_best_quartile` | Mejor cuartil Scimago | texto | Mejor cuartil de la fuente en Scimago (Q1 es el más alto). | `Q2` |
+| `apc_usd` | APC (USD) | número decimal | Cargo por procesamiento de artículo (APC) en dólares. | `0.85` |
+| `has_waiver` | Tiene exención de APC | sí/no (true/false) | Indica si ofrece exención del APC. | `true` |
+| `products_count` | Productos en ImpactU | número entero | Número de productos de ImpactU publicados en la fuente. | `12` |
+| `citations_count_openalex` | Citas (OpenAlex) | número entero | Número de citas según OpenAlex. | `12` |
+| `open_access_start_year` | Año de inicio del acceso abierto | número entero | Año desde el que la fuente es de acceso abierto. | `12` |
+| `publication_time_weeks` | Semanas hasta publicación | número entero | Semanas que tarda la fuente en publicar un artículo, según lo que informa. | `12` |
+| `languages` | Idiomas | lista de valores | Idiomas en los que publica. | `(varios valores)` |
+| `keywords` | Palabras clave | lista de valores | Palabras clave. | `(varios valores)` |
+| `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
+
+## Tabla relacionada: `impactu_fuentes_source_external_ids_<filtros>_<fecha>.csv`
+
+Identificadores de la fuente en otros sistemas (por ejemplo ISSN).
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Fuentes (revistas y otras)» al que pertenece la fila. Une con la columna source_id del archivo principal. |  |
+| `source` | Fuente | texto | Sistema que asigna el identificador. |  |
+| `id` | Identificador | identificador | Identificador de la fuente en ese sistema. | `0000-0000` |
+
+## Tabla relacionada: `impactu_fuentes_source_types_<filtros>_<fecha>.csv`
+
+Tipo de fuente (revista, repositorio, libro…).
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Fuentes (revistas y otras)» al que pertenece la fila. Une con la columna source_id del archivo principal. |  |
+| `source` | Clasificación | texto | Clasificación que asigna el tipo. |  |
+| `type` | Tipo | texto | Tipo de fuente. |  |
+
+## Tabla relacionada: `impactu_fuentes_source_licenses_<filtros>_<fecha>.csv`
+
+Licencias con las que la fuente publica sus contenidos.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Fuentes (revistas y otras)» al que pertenece la fila. Une con la columna source_id del archivo principal. |  |
+| `type` | Licencia | texto | Licencia (por ejemplo CC BY). |  |
+| `url` | Enlace | texto | Enlace al texto de la licencia. |  |
+
+## Tabla relacionada: `impactu_fuentes_source_rankings_<filtros>_<fecha>.csv`
+
+Clasificaciones de la fuente en índices como Scimago o Publindex, por categoría y período.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Fuentes (revistas y otras)» al que pertenece la fila. Une con la columna source_id del archivo principal. |  |
+| `source` | Índice | texto | Índice o sistema de clasificación. |  |
+| `category_name` | Categoría | texto | Categoría temática o del índice en la que se clasifica la fuente. |  |
+| `rank` | Clasificación | texto | Posición o categoría que obtiene la fuente (por ejemplo Q1 o A1). |  |
+| `from_date` | Desde | fecha | Inicio del período de vigencia. | `2020-05-17` |
+| `to_date` | Hasta | fecha | Fin del período de vigencia. | `2020-05-17` |
+
+## Tabla relacionada: `impactu_fuentes_source_external_urls_<filtros>_<fecha>.csv`
+
+Enlaces de la fuente (por ejemplo su sitio web).
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `source_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Fuentes (revistas y otras)» al que pertenece la fila. Une con la columna source_id del archivo principal. |  |
+| `source` | Fuente | texto | Origen del enlace. |  |
+| `url` | Enlace | texto | Dirección web. |  |
+
+Los ejemplos son inventados, solo muestran la forma del dato.
+
+[Volver al diccionario](README.md) · [Guía de descargas](../guia_descargas.md)
