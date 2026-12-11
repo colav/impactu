@@ -41,6 +41,7 @@ erDiagram
         float primary_topic_score
         boolean is_thesis
         list keywords
+        string impactu_type
         list data_sources
         datetime updated_at
     }

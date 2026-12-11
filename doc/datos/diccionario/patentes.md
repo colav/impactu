@@ -9,6 +9,7 @@ Cada archivo se identifica con la clave `patent_id`. Las columnas de la tabla de
 | Archivo | Qué contiene |
 |---|---|
 | `impactu_patentes_<filtros>_<fecha>.csv` | Una fila por registro de «Patentes». |
+| `impactu_patentes_patent_titles_<filtros>_<fecha>.csv` | Títulos de la patente. Se une con el archivo principal por `patent_id`. |
 | `impactu_patentes_patent_authors_<filtros>_<fecha>.csv` | Inventores de cada patente. Se une con el archivo principal por `patent_id`. |
 | `impactu_patentes_patent_applicants_<filtros>_<fecha>.csv` | Solicitantes de la patente (personas u organizaciones que la solicitan). Se une con el archivo principal por `patent_id`. |
 | `impactu_patentes_patent_types_<filtros>_<fecha>.csv` | Tipo de patente según cada clasificación. Se une con el archivo principal por `patent_id`. |
@@ -31,8 +32,20 @@ Cada archivo se identifica con la clave `patent_id`. Las columnas de la tabla de
 | `date_filed` | Fecha de solicitud | fecha | Fecha de la solicitud. | `2020-05-17` |
 | `date_published` | Fecha de publicación | fecha | Fecha de publicación. | `2020-05-17` |
 | `author_count` | Número de inventores | número entero | Número de inventores registrados. | `12` |
-| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
+| `primary_topic_score` | Puntaje del tópico principal | número decimal | Puntaje (entre 0 y 1) de la relación con el tópico principal. | `0.85` |
+
+## Tabla relacionada: `impactu_patentes_patent_titles_<filtros>_<fecha>.csv`
+
+Títulos de la patente.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `patent_id` | ID ImpactU | identificador | Identificador ImpactU del registro de «Patentes» al que pertenece la fila. Une con la columna patent_id del archivo principal. |  |
+| `title` | Título | texto | Título de la patente. |  |
+| `lang` | Idioma | texto | Idioma del texto, con el código de dos letras (es, en, pt…). | `es` |
+| `source` | Fuente | texto | Fuente de datos de la que viene este registro (por ejemplo OpenAlex, Minciencias o ORCID). |  |
 
 ## Tabla relacionada: `impactu_patentes_patent_authors_<filtros>_<fecha>.csv`
 
@@ -56,6 +69,8 @@ Solicitantes de la patente (personas u organizaciones que la solicitan).
 | `position` | Orden | número entero | Lugar del solicitante en la lista. | `1` |
 | `name` | Solicitante | texto | Nombre del solicitante. |  |
 | `applicant_id` | ID | identificador | Identificador del solicitante, cuando existe. |  |
+| `source` | Fuente | texto | Fuente de datos de la que viene este registro (por ejemplo OpenAlex, Minciencias o ORCID). |  |
+| `types` | Tipos de solicitante | lista de valores | Tipos del solicitante (por ejemplo persona u organización). | `(varios valores)` |
 
 ## Tabla relacionada: `impactu_patentes_patent_types_<filtros>_<fecha>.csv`
 
@@ -67,6 +82,9 @@ Tipo de patente según cada clasificación.
 | `source` | Clasificación | texto | Clasificación que asigna el tipo. |  |
 | `type` | Tipo | texto | Tipo de patente. |  |
 | `level` | Nivel | número entero | Nivel dentro de la jerarquía de la clasificación (0 es el más general). | `1` |
+| `parent` | Grupo del tipo | texto | Tipo superior dentro de la jerarquía de la clasificación. |  |
+| `code` | Código del tipo | texto | Código del tipo en la clasificación. |  |
+| `class` | Clase del tipo | texto | Clase o grupo del tipo en la clasificación. |  |
 
 ## Tabla relacionada: `impactu_patentes_patent_groups_<filtros>_<fecha>.csv`
 

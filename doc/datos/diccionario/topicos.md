@@ -22,6 +22,9 @@ Cada archivo se identifica con la clave `topic_id`. Las columnas de la tabla de 
 | `subfield_name` | Subcampo | texto | Subcampo al que pertenece el tópico. |  |
 | `field_name` | Campo | texto | Campo al que pertenece el tópico. |  |
 | `domain_name` | Dominio | texto | Dominio al que pertenece el tópico. |  |
+| `subfield_id` | ID del subcampo | identificador | Identificador del subcampo. |  |
+| `field_id` | ID del campo | identificador | Identificador del campo. |  |
+| `domain_id` | ID del dominio | identificador | Identificador del dominio. |  |
 
 Los ejemplos son inventados, solo muestran la forma del dato.
 

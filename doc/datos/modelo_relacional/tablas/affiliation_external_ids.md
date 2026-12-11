@@ -3,7 +3,7 @@
 Identificadores de la institución en otros sistemas (por ejemplo ROR o código de grupo). Solo salen los identificadores públicos.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 226.315
+- **Registros en la versión vigente:** 226.290
 - **Clave:** `affiliation_id`
 
 ## Columnas
@@ -21,5 +21,6 @@ Identificadores de la institución en otros sistemas (por ejemplo ROR o código 
 ## Qué se publica
 
 - De la fuente `nit` solo se publican los identificadores con forma de persona jurídica (nueve dígitos que empiezan por 8 o por 9); los demás se ocultan porque el NIT de una persona natural es su cédula.
+- Solo se publican identificadores de fuentes revisadas como públicas; la lista está en la descarga completa.
 
 [Volver a las tablas](README.md) · [Entidades](../er_general.md)

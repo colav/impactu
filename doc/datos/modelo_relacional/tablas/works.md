@@ -26,7 +26,7 @@ Productos de investigación: una fila por producto.
 | `publisher_name` | texto | sí | Nombre de la editorial. | Sí |
 | `dissemination_medium` | texto | sí | Medio de divulgación (por ejemplo impreso o electrónico). | Sí |
 | `is_open_access` | sí/no (true/false) | sí | Indica si está disponible en acceso abierto. | Sí |
-| `oa_status` | texto | sí | Tipo de acceso abierto (por ejemplo oro, verde, híbrido o cerrado). | Sí |
+| `oa_status` | texto | sí | Ruta de acceso abierto: dorado, verde, híbrido, bronce, diamante o cerrado; «Desconocido» si no se pudo determinar. En el archivo sale con estos nombres en español. | Sí |
 | `oa_status_source` | texto | sí | Fuente que informa el tipo de acceso abierto. | Sí |
 | `oa_url` | texto | sí | Enlace donde se puede leer el producto en acceso abierto. | Sí |
 | `has_repository_fulltext` | sí/no (true/false) | sí | Indica si hay texto completo disponible en un repositorio. | Sí |
@@ -42,8 +42,9 @@ Productos de investigación: una fila por producto.
 | `citations_count_scholar` | número entero | sí | Número de citas según Google Scholar. | Sí |
 | `primary_topic_id` | texto | sí | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. | Sí |
 | `primary_topic_score` | número decimal | sí | Puntaje (entre 0 y 1) de la relación con el tópico principal. | Sí |
-| `is_thesis` | sí/no (true/false) | sí | Indica si el producto es una tesis. | Sí |
+| `is_thesis` | sí/no (true/false) | sí | Indica si el producto es una tesis. Solo lo informan algunos repositorios; para clasificar por tipo use «Tipo de producto». Ya no es un filtro del visor. | Sí |
 | `keywords` | lista de valores | no | Palabras clave. | Sí |
+| `impactu_type` | texto | sí | Tipo de producto según la clasificación de ImpactU (por ejemplo artículo de revista, libro o tesis de posgrado). Queda vacío cuando el producto no tiene tipo. | Sí |
 | `data_sources` | lista de valores | no | Fuentes de datos que aportaron información a este registro. | Sí |
 | `updated_at` | fecha y hora | sí | Fecha y hora de la última actualización del registro en ImpactU. | Sí |
 

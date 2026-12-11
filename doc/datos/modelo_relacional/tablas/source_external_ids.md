@@ -18,4 +18,8 @@ Identificadores de la fuente en otros sistemas (por ejemplo ISSN).
 
 - `source_id` une con `source_id` de [`sources`](sources.md) (muchas filas de esta tabla por cada registro de la principal).
 
+## Qué se publica
+
+- Solo se publican identificadores de fuentes revisadas como públicas; la lista está en la descarga completa.
+
 [Volver a las tablas](README.md) · [Entidades](../er_general.md)

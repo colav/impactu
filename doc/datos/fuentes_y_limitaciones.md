@@ -10,7 +10,7 @@ ImpactU integra datos de varias fuentes y los unifica en un solo identificador p
 - **ORCID**: identificadores de personas y sus productos.
 - **ROR**: identificadores de instituciones.
 - **DOAJ, Scimago y Publindex**: información de revistas (acceso abierto, cuartiles, clasificación).
-- **Lens**: patentes.
+- **Lens (patentes)**: patentes.
 - **Repositorios institucionales** (DSpace) y sistemas de información de las universidades, como SIIU.
 
 En cada tabla, la columna «Fuente» (o «Fuentes de datos») indica de qué fuente viene cada registro. Un mismo producto puede venir de varias fuentes: ImpactU las junta y conserva el origen de cada dato.
@@ -35,7 +35,8 @@ Algunas columnas son públicas porque vienen de fuentes públicas. Por ejemplo, 
 - **Autores sin identificar.** Algunos autores no se pudieron asociar a una persona de ImpactU: su `person_id` queda vacío y el nombre es el que figura en el producto.
 - **Una persona puede aparecer con nombres distintos** en productos diferentes, y dos personas distintas pueden compartir nombre. Use `person_id`, no el nombre, para contar personas.
 - **Citas.** Las columnas «Citas (OpenAlex)» y «Citas (Google Scholar)» son cifras de fuentes distintas y no se suman. Cambian con cada versión de los datos.
-- **Cifras que pueden diferir de los perfiles en la web de ImpactU.** Los totales de un perfil (por ejemplo, el número de productos de una universidad) pueden no coincidir con la suma de lo que se descarga aquí, porque cada vista puede aplicar reglas de conteo distintas. Cuando necesite una cifra oficial, indique de dónde la tomó y la fecha de corte.
+- **Filtro por institución y perfil de ImpactU.** Al filtrar por institución o grupo, el visor incluye por defecto los grupos, facultades y departamentos de esa institución, como el perfil de ImpactU (por ejemplo, unos 140.000 productos para la Universidad de Antioquia, frente a unos 129.000 con solo la afiliación directa). Si desmarca **Incluir grupos, facultades y departamentos**, obtiene la afiliación directa. Aun así, el 40 % de los productos sin afiliación de autores no aparece en ninguno de los dos casos, y los totales de otras vistas pueden diferir por sus propias reglas de conteo. Cuando necesite una cifra de referencia, indique de dónde la tomó y la fecha de corte.
+- **Facultades y departamentos académicos: solo de siete universidades.** ImpactU no tiene todas las facultades ni los departamentos académicos de Colombia, sino los de las universidades que participan en el proyecto y los entregan. Hoy hay **80 facultades en 7 instituciones y 404 departamentos en 6**: Universidad de Antioquia (24 facultades y 128 departamentos), Universidad FUCS (9 y 86), Universidad del Valle (11 y 80), Universidad Icesi (6 y 76), Universidad Externado de Colombia (18 y 22), Universidad Pedagógica Nacional (5 y 12) y Universidad Autónoma Latinoamericana (7 facultades y ningún departamento). Para cualquier otra institución los selectores de Facultades y Departamentos no tienen opciones: **filtre por la institución** (selector de Instituciones). Las cifras corresponden a la versión de los datos del 2026-11-20 y pueden cambiar con cada carga.
 - **Títulos y resúmenes en varios idiomas.** Un producto puede tener varios títulos (por idioma o fuente). La tabla principal muestra uno, con preferencia por el español y luego el inglés.
 - **Texto de las fuentes.** Los datos se muestran tal como los informan las fuentes; pueden traer errores de escritura, caracteres extraños o campos vacíos.
 
