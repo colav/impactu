@@ -12,7 +12,7 @@ productos,impactu_productos_<filtros>_<fecha>.csv,works,issue,Número,texto,Núm
 productos,impactu_productos_<filtros>_<fecha>.csv,works,pages,Páginas,texto,"Páginas, por ejemplo «45-60».",45-60
 productos,impactu_productos_<filtros>_<fecha>.csv,works,book_title,Título del libro,texto,"Título del libro, para capítulos.",
 productos,impactu_productos_<filtros>_<fecha>.csv,works,is_open_access,Acceso abierto,sí/no (true/false),Indica si está disponible en acceso abierto.,true
-productos,(solo filtro),works,type,Tipo de producto,texto,"Filtro: tipo de producto según la clasificación de ImpactU (lista fija, por ejemplo artículo de revista, libro o tesis; «Sin información» si no tiene tipo). No aparece como columna en la descarga; use la tabla relacionada «tipos».",
+productos,impactu_productos_<filtros>_<fecha>.csv,works,impactu_type,Tipo de producto,texto,"Tipo de producto según la clasificación de ImpactU (por ejemplo artículo de revista, libro o tesis de posgrado). Queda vacío cuando el producto no tiene tipo.",
 productos,impactu_productos_<filtros>_<fecha>.csv,works,oa_status,Acceso abierto,texto,"Ruta de acceso abierto: dorado, verde, híbrido, bronce, diamante o cerrado; «Desconocido» si no se pudo determinar. En el archivo sale con estos nombres en español.",
 productos,impactu_productos_<filtros>_<fecha>.csv,works,oa_url,Enlace de acceso abierto,texto,Enlace donde se puede leer el producto en acceso abierto.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,author_count,Número de autores,número entero,Número de autores registrados.,12

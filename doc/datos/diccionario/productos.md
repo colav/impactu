@@ -33,6 +33,7 @@ Cada archivo se identifica con la clave `work_id`. Las columnas de la tabla de a
 | `pages` | Páginas | texto | Páginas, por ejemplo «45-60». | `45-60` |
 | `book_title` | Título del libro | texto | Título del libro, para capítulos. |  |
 | `is_open_access` | Acceso abierto | sí/no (true/false) | Indica si está disponible en acceso abierto. | `true` |
+| `impactu_type` | Tipo de producto | texto | Tipo de producto según la clasificación de ImpactU (por ejemplo artículo de revista, libro o tesis de posgrado). Queda vacío cuando el producto no tiene tipo. |  |
 | `oa_status` | Acceso abierto | texto | Ruta de acceso abierto: dorado, verde, híbrido, bronce, diamante o cerrado; «Desconocido» si no se pudo determinar. En el archivo sale con estos nombres en español. |  |
 | `oa_url` | Enlace de acceso abierto | texto | Enlace donde se puede leer el producto en acceso abierto. |  |
 | `author_count` | Número de autores | número entero | Número de autores registrados. | `12` |
@@ -100,7 +101,6 @@ Se pueden usar en los filtros del visor, pero no salen como columnas del archivo
 
 | Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
 |---|---|---|---|---|
-| `type` | Tipo de producto | texto | Filtro: tipo de producto según la clasificación de ImpactU (lista fija, por ejemplo artículo de revista, libro o tesis; «Sin información» si no tiene tipo). No aparece como columna en la descarga; use la tabla relacionada «tipos». |  |
 | `affiliation_id` | Institución, facultad, departamento o grupo | identificador | Filtro: productos con al menos un autor en esa institución, facultad, departamento o grupo (por defecto incluye sus dependencias). No aparece como columna en la descarga. |  |
 | `state` | Departamento o estado de la institución de un autor | texto | Filtro: departamento o estado de la institución de algún autor. No aparece como columna en la descarga. |  |
 | `city` | Ciudad de la institución de un autor | texto | Filtro: ciudad de la institución de algún autor. No aparece como columna en la descarga. |  |
