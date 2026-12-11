@@ -26,22 +26,22 @@ Cada archivo se identifica con la clave `work_id`. Las columnas de la tabla de a
 | `date_published` | Fecha de publicación | fecha | Fecha de publicación, cuando la fuente la informa completa. | `2020-05-17` |
 | `doi` | DOI | texto | DOI del producto (identificador internacional de objetos digitales). | `10.0000/ejemplo.2020.001` |
 | `source_name` | Revista o fuente | texto | Nombre de la revista o fuente donde se publicó. | `Revista de Ejemplo` |
-| `source_id` | ID de la fuente | identificador | Identificador ImpactU de la revista o fuente. Sirve para unir con el tema Fuentes. |  |
+| `source_id` | Revista o fuente | identificador | Identificador ImpactU de la revista o fuente. Sirve para unir con el tema Fuentes. |  |
 | `publisher_name` | Editorial | texto | Nombre de la editorial. |  |
 | `volume` | Volumen | texto | Volumen de la revista. |  |
 | `issue` | Número | texto | Número de la revista. |  |
 | `pages` | Páginas | texto | Páginas, por ejemplo «45-60». | `45-60` |
 | `book_title` | Título del libro | texto | Título del libro, para capítulos. |  |
 | `is_open_access` | Acceso abierto | sí/no (true/false) | Indica si está disponible en acceso abierto. | `true` |
-| `oa_status` | Tipo de acceso abierto | texto | Tipo de acceso abierto (por ejemplo oro, verde, híbrido o cerrado). |  |
+| `oa_status` | Acceso abierto | texto | Ruta de acceso abierto: dorado, verde, híbrido, bronce, diamante o cerrado; «Desconocido» si no se pudo determinar. En el archivo sale con estos nombres en español. |  |
 | `oa_url` | Enlace de acceso abierto | texto | Enlace donde se puede leer el producto en acceso abierto. |  |
 | `author_count` | Número de autores | número entero | Número de autores registrados. | `12` |
 | `citations_count_openalex` | Citas (OpenAlex) | número entero | Número de citas según OpenAlex. | `12` |
 | `citations_count_scholar` | Citas (Google Scholar) | número entero | Número de citas según Google Scholar. | `12` |
 | `references_count` | Referencias | número entero | Número de referencias bibliográficas que cita el producto. | `12` |
-| `is_thesis` | Es tesis | sí/no (true/false) | Indica si el producto es una tesis. | `true` |
+| `is_thesis` | Es tesis | sí/no (true/false) | Indica si el producto es una tesis. Solo lo informan algunos repositorios; para clasificar por tipo use «Tipo de producto». Ya no es un filtro del visor. | `true` |
 | `apc_paid_value_usd` | APC pagado (USD) | número decimal | Valor pagado por cargos de procesamiento de artículo (APC), en dólares. | `0.85` |
-| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `keywords` | Palabras clave | lista de valores | Palabras clave. | `(varios valores)` |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
 
@@ -100,7 +100,8 @@ Se pueden usar en los filtros del visor, pero no salen como columnas del archivo
 
 | Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
 |---|---|---|---|---|
-| `affiliation_id` | Institución o grupo de un autor (ID) | identificador | Filtro: productos con al menos un autor en esa institución o grupo. No aparece como columna en la descarga. |  |
+| `type` | Tipo de producto | texto | Filtro: tipo de producto según la clasificación de ImpactU (lista fija, por ejemplo artículo de revista, libro o tesis; «Sin información» si no tiene tipo). No aparece como columna en la descarga; use la tabla relacionada «tipos». |  |
+| `affiliation_id` | Institución, facultad, departamento o grupo | identificador | Filtro: productos con al menos un autor en esa institución, facultad, departamento o grupo (por defecto incluye sus dependencias). No aparece como columna en la descarga. |  |
 | `state` | Departamento o estado de la institución de un autor | texto | Filtro: departamento o estado de la institución de algún autor. No aparece como columna en la descarga. |  |
 | `city` | Ciudad de la institución de un autor | texto | Filtro: ciudad de la institución de algún autor. No aparece como columna en la descarga. |  |
 

@@ -31,7 +31,7 @@ Cada archivo se identifica con la clave `person_id`. Las columnas de la tabla de
 | `citations_count_scholar` | Citas (Google Scholar) | número entero | Número de citas según Google Scholar. | `12` |
 | `h_index` | Índice H | número entero | Índice H. | `12` |
 | `h5_index` | Índice H5 | número entero | Índice H calculado con los últimos cinco años. | `12` |
-| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
 
 ## Tabla relacionada: `impactu_personas_person_affiliations_<filtros>_<fecha>.csv`
@@ -88,7 +88,7 @@ Se pueden usar en los filtros del visor, pero no salen como columnas del archivo
 
 | Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
 |---|---|---|---|---|
-| `affiliation_id` | Afiliación (ID) | identificador | Filtro: personas con esa institución o grupo entre sus afiliaciones. No aparece como columna en la descarga. |  |
+| `affiliation_id` | Institución, facultad, departamento o grupo | identificador | Filtro: personas con esa institución o grupo entre sus afiliaciones. No aparece como columna en la descarga. |  |
 | `state` | Departamento o estado de una afiliación | texto | Filtro: departamento o estado de alguna de sus afiliaciones. No aparece como columna en la descarga. |  |
 | `city` | Ciudad de una afiliación | texto | Filtro: ciudad de alguna de sus afiliaciones. No aparece como columna en la descarga. |  |
 

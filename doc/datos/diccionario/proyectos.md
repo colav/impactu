@@ -30,7 +30,7 @@ Cada archivo se identifica con la clave `project_id`. Las columnas de la tabla d
 | `date_end` | Fecha de fin | fecha | Fecha de fin. | `2020-05-17` |
 | `author_count` | Número de participantes | número entero | Número de participantes registrados. | `12` |
 | `abstract` | Resumen | texto | Texto del resumen. |  |
-| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
 
 ## Tabla relacionada: `impactu_proyectos_project_authors_<filtros>_<fecha>.csv`

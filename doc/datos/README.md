@@ -19,6 +19,7 @@ Arriba de cada tabla el visor muestra «Datos al …»: es la fecha de corte de 
 | [Diccionario de datos](diccionario/README.md) | Qué significa cada columna de cada archivo descargable, con ejemplos inventados |
 | [Modelo relacional completo](modelo_relacional/README.md) | Todas las tablas públicas y sus columnas, con diagramas de relaciones; útil para consultas y para Power BI |
 | [Guía de descargas](guia_descargas.md) | Descargar con filtros, unir tablas en Excel y Power BI, ejemplo «productos de Medellín y sus autores», topes de descarga |
+| [Reglas de territorio y conteo](reglas_territorio_y_conteo.md) | Cómo se asigna departamento y ciudad, cómo se cuentan los productos de una institución (con y sin dependencias), qué es una fila de Eventos y la fecha de corte |
 | [Fuentes, cobertura y limitaciones](fuentes_y_limitaciones.md) | De dónde salen los datos, qué no se publica y por qué, y qué tener en cuenta al interpretar las cifras |
 | [Versiones de los datos](versiones.md) | Fecha de corte vigente, cantidad de registros y cambios entre versiones |
 

@@ -88,8 +88,8 @@ Se pueden usar en los filtros del visor, pero no salen como columnas del archivo
 | Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
 |---|---|---|---|---|
 | `type` | Tipo de evento | texto | Filtro: tipo de evento. No aparece como columna en la descarga; use la tabla «tipos». |  |
-| `affiliation_id` | Afiliación de un participante (ID) | identificador | Filtro: participaciones con esa institución o grupo. No aparece como columna en la descarga. |  |
-| `group_id` | Grupo (ID) | identificador | Filtro: participaciones asociadas a ese grupo. No aparece como columna en la descarga. |  |
+| `affiliation_id` | Institución, facultad, departamento o grupo | identificador | Filtro: participaciones con esa institución o grupo. No aparece como columna en la descarga. |  |
+| `group_id` | Grupo de investigación | identificador | Filtro: participaciones asociadas a ese grupo. No aparece como columna en la descarga. |  |
 
 Los ejemplos son inventados, solo muestran la forma del dato.
 

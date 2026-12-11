@@ -5,25 +5,26 @@ productos,impactu_productos_<filtros>_<fecha>.csv,works,year_published,Año de p
 productos,impactu_productos_<filtros>_<fecha>.csv,works,date_published,Fecha de publicación,fecha,"Fecha de publicación, cuando la fuente la informa completa.",2020-05-17
 productos,impactu_productos_<filtros>_<fecha>.csv,works,doi,DOI,texto,DOI del producto (identificador internacional de objetos digitales).,10.0000/ejemplo.2020.001
 productos,impactu_productos_<filtros>_<fecha>.csv,works,source_name,Revista o fuente,texto,Nombre de la revista o fuente donde se publicó.,Revista de Ejemplo
-productos,impactu_productos_<filtros>_<fecha>.csv,works,source_id,ID de la fuente,identificador,Identificador ImpactU de la revista o fuente. Sirve para unir con el tema Fuentes.,
+productos,impactu_productos_<filtros>_<fecha>.csv,works,source_id,Revista o fuente,identificador,Identificador ImpactU de la revista o fuente. Sirve para unir con el tema Fuentes.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,publisher_name,Editorial,texto,Nombre de la editorial.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,volume,Volumen,texto,Volumen de la revista.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,issue,Número,texto,Número de la revista.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,pages,Páginas,texto,"Páginas, por ejemplo «45-60».",45-60
 productos,impactu_productos_<filtros>_<fecha>.csv,works,book_title,Título del libro,texto,"Título del libro, para capítulos.",
 productos,impactu_productos_<filtros>_<fecha>.csv,works,is_open_access,Acceso abierto,sí/no (true/false),Indica si está disponible en acceso abierto.,true
-productos,impactu_productos_<filtros>_<fecha>.csv,works,oa_status,Tipo de acceso abierto,texto,"Tipo de acceso abierto (por ejemplo oro, verde, híbrido o cerrado).",
+productos,(solo filtro),works,type,Tipo de producto,texto,"Filtro: tipo de producto según la clasificación de ImpactU (lista fija, por ejemplo artículo de revista, libro o tesis; «Sin información» si no tiene tipo). No aparece como columna en la descarga; use la tabla relacionada «tipos».",
+productos,impactu_productos_<filtros>_<fecha>.csv,works,oa_status,Acceso abierto,texto,"Ruta de acceso abierto: dorado, verde, híbrido, bronce, diamante o cerrado; «Desconocido» si no se pudo determinar. En el archivo sale con estos nombres en español.",
 productos,impactu_productos_<filtros>_<fecha>.csv,works,oa_url,Enlace de acceso abierto,texto,Enlace donde se puede leer el producto en acceso abierto.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,author_count,Número de autores,número entero,Número de autores registrados.,12
 productos,impactu_productos_<filtros>_<fecha>.csv,works,citations_count_openalex,Citas (OpenAlex),número entero,Número de citas según OpenAlex.,12
 productos,impactu_productos_<filtros>_<fecha>.csv,works,citations_count_scholar,Citas (Google Scholar),número entero,Número de citas según Google Scholar.,12
 productos,impactu_productos_<filtros>_<fecha>.csv,works,references_count,Referencias,número entero,Número de referencias bibliográficas que cita el producto.,12
-productos,impactu_productos_<filtros>_<fecha>.csv,works,is_thesis,Es tesis,sí/no (true/false),Indica si el producto es una tesis.,true
+productos,impactu_productos_<filtros>_<fecha>.csv,works,is_thesis,Es tesis,sí/no (true/false),Indica si el producto es una tesis. Solo lo informan algunos repositorios; para clasificar por tipo use «Tipo de producto». Ya no es un filtro del visor.,true
 productos,impactu_productos_<filtros>_<fecha>.csv,works,apc_paid_value_usd,APC pagado (USD),número decimal,"Valor pagado por cargos de procesamiento de artículo (APC), en dólares.",0.85
-productos,impactu_productos_<filtros>_<fecha>.csv,works,primary_topic_id,Tópico principal (ID),identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
+productos,impactu_productos_<filtros>_<fecha>.csv,works,primary_topic_id,Tópico principal,identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
 productos,impactu_productos_<filtros>_<fecha>.csv,works,keywords,Palabras clave,lista de valores,Palabras clave.,(varios valores)
 productos,impactu_productos_<filtros>_<fecha>.csv,works,data_sources,Fuentes de datos,lista de valores,Fuentes de datos que aportaron información a este registro.,(varios valores)
-productos,(solo filtro),works,affiliation_id,Institución o grupo de un autor (ID),identificador,Filtro: productos con al menos un autor en esa institución o grupo. No aparece como columna en la descarga.,
+productos,(solo filtro),works,affiliation_id,"Institución, facultad, departamento o grupo",identificador,"Filtro: productos con al menos un autor en esa institución, facultad, departamento o grupo (por defecto incluye sus dependencias). No aparece como columna en la descarga.",
 productos,(solo filtro),works,state,Departamento o estado de la institución de un autor,texto,Filtro: departamento o estado de la institución de algún autor. No aparece como columna en la descarga.,
 productos,(solo filtro),works,city,Ciudad de la institución de un autor,texto,Filtro: ciudad de la institución de algún autor. No aparece como columna en la descarga.,
 productos,impactu_productos_work_authors_<filtros>_<fecha>.csv,work_authors,work_id,ID ImpactU,identificador,Identificador ImpactU del registro de «Productos» al que pertenece la fila. Une con la columna work_id del archivo principal.,
@@ -53,13 +54,13 @@ personas,impactu_personas_<filtros>_<fecha>.csv,person,full_name,Nombre,texto,No
 personas,impactu_personas_<filtros>_<fecha>.csv,person,first_names,Nombres,texto,Nombres de pila.,María
 personas,impactu_personas_<filtros>_<fecha>.csv,person,last_names,Apellidos,texto,Apellidos.,Pérez Ejemplo
 personas,impactu_personas_<filtros>_<fecha>.csv,person,sex,Sexo,texto,"Sexo, tal como lo informa la fuente pública. Puede estar vacío.",F
-personas,(solo filtro),person,affiliation_id,Afiliación (ID),identificador,Filtro: personas con esa institución o grupo entre sus afiliaciones. No aparece como columna en la descarga.,
+personas,(solo filtro),person,affiliation_id,"Institución, facultad, departamento o grupo",identificador,Filtro: personas con esa institución o grupo entre sus afiliaciones. No aparece como columna en la descarga.,
 personas,impactu_personas_<filtros>_<fecha>.csv,person,products_count,Productos,número entero,Número de productos de ImpactU de la persona.,12
 personas,impactu_personas_<filtros>_<fecha>.csv,person,citations_count_openalex,Citas (OpenAlex),número entero,Número de citas según OpenAlex.,12
 personas,impactu_personas_<filtros>_<fecha>.csv,person,citations_count_scholar,Citas (Google Scholar),número entero,Número de citas según Google Scholar.,12
 personas,impactu_personas_<filtros>_<fecha>.csv,person,h_index,Índice H,número entero,Índice H.,12
 personas,impactu_personas_<filtros>_<fecha>.csv,person,h5_index,Índice H5,número entero,Índice H calculado con los últimos cinco años.,12
-personas,impactu_personas_<filtros>_<fecha>.csv,person,primary_topic_id,Tópico principal (ID),identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
+personas,impactu_personas_<filtros>_<fecha>.csv,person,primary_topic_id,Tópico principal,identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
 personas,impactu_personas_<filtros>_<fecha>.csv,person,data_sources,Fuentes de datos,lista de valores,Fuentes de datos que aportaron información a este registro.,(varios valores)
 personas,(solo filtro),person,state,Departamento o estado de una afiliación,texto,Filtro: departamento o estado de alguna de sus afiliaciones. No aparece como columna en la descarga.,
 personas,(solo filtro),person,city,Ciudad de una afiliación,texto,Filtro: ciudad de alguna de sus afiliaciones. No aparece como columna en la descarga.,
@@ -160,7 +161,7 @@ proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,date_init,Fecha de in
 proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,date_end,Fecha de fin,fecha,Fecha de fin.,2020-05-17
 proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,author_count,Número de participantes,número entero,Número de participantes registrados.,12
 proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,abstract,Resumen,texto,Texto del resumen.,
-proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,primary_topic_id,Tópico principal (ID),identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
+proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,primary_topic_id,Tópico principal,identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
 proyectos,impactu_proyectos_<filtros>_<fecha>.csv,projects,data_sources,Fuentes de datos,lista de valores,Fuentes de datos que aportaron información a este registro.,(varios valores)
 proyectos,impactu_proyectos_project_authors_<filtros>_<fecha>.csv,project_authors,project_id,ID ImpactU,identificador,Identificador ImpactU del registro de «Proyectos» al que pertenece la fila. Une con la columna project_id del archivo principal.,
 proyectos,impactu_proyectos_project_authors_<filtros>_<fecha>.csv,project_authors,position,Orden,número entero,Lugar de la persona en la lista de participantes.,1
@@ -195,7 +196,7 @@ patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,year_published,Año de p
 patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,date_filed,Fecha de solicitud,fecha,Fecha de la solicitud.,2020-05-17
 patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,date_published,Fecha de publicación,fecha,Fecha de publicación.,2020-05-17
 patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,author_count,Número de inventores,número entero,Número de inventores registrados.,12
-patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,primary_topic_id,Tópico principal (ID),identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
+patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,primary_topic_id,Tópico principal,identificador,Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos.,
 patentes,impactu_patentes_<filtros>_<fecha>.csv,patents,data_sources,Fuentes de datos,lista de valores,Fuentes de datos que aportaron información a este registro.,(varios valores)
 patentes,impactu_patentes_patent_authors_<filtros>_<fecha>.csv,patent_authors,patent_id,ID ImpactU,identificador,Identificador ImpactU del registro de «Patentes» al que pertenece la fila. Une con la columna patent_id del archivo principal.,
 patentes,impactu_patentes_patent_authors_<filtros>_<fecha>.csv,patent_authors,position,Orden,número entero,Lugar del inventor en la lista.,1
@@ -235,8 +236,8 @@ topicos,impactu_topicos_<filtros>_<fecha>.csv,topics,domain_name,Dominio,texto,D
 eventos,impactu_eventos_<filtros>_<fecha>.csv,events,event_id,ID ImpactU,identificador,Identificador ImpactU de la participación en el evento. Es la llave para unir con las tablas relacionadas. Un mismo evento aparece con una fila por participante.,
 eventos,impactu_eventos_<filtros>_<fecha>.csv,events,title,Título,texto,Título del registro; la descarga lo incluye siempre.,
 eventos,(solo filtro),events,type,Tipo de evento,texto,Filtro: tipo de evento. No aparece como columna en la descarga; use la tabla «tipos».,
-eventos,(solo filtro),events,affiliation_id,Afiliación de un participante (ID),identificador,Filtro: participaciones con esa institución o grupo. No aparece como columna en la descarga.,
-eventos,(solo filtro),events,group_id,Grupo (ID),identificador,Filtro: participaciones asociadas a ese grupo. No aparece como columna en la descarga.,
+eventos,(solo filtro),events,affiliation_id,"Institución, facultad, departamento o grupo",identificador,Filtro: participaciones con esa institución o grupo. No aparece como columna en la descarga.,
+eventos,(solo filtro),events,group_id,Grupo de investigación,identificador,Filtro: participaciones asociadas a ese grupo. No aparece como columna en la descarga.,
 eventos,impactu_eventos_<filtros>_<fecha>.csv,events,author_count,Número de participantes,número entero,Número de participantes registrados.,12
 eventos,impactu_eventos_<filtros>_<fecha>.csv,events,abstract,Resumen,texto,Texto del resumen.,
 eventos,impactu_eventos_<filtros>_<fecha>.csv,events,data_sources,Fuentes de datos,lista de valores,Fuentes de datos que aportaron información a este registro.,(varios valores)

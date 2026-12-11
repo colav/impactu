@@ -31,7 +31,7 @@ Cada archivo se identifica con la clave `patent_id`. Las columnas de la tabla de
 | `date_filed` | Fecha de solicitud | fecha | Fecha de la solicitud. | `2020-05-17` |
 | `date_published` | Fecha de publicación | fecha | Fecha de publicación. | `2020-05-17` |
 | `author_count` | Número de inventores | número entero | Número de inventores registrados. | `12` |
-| `primary_topic_id` | Tópico principal (ID) | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
+| `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
 
 ## Tabla relacionada: `impactu_patentes_patent_authors_<filtros>_<fecha>.csv`

@@ -5,9 +5,17 @@ Cómo descargar datos de ImpactU con filtros, y cómo relacionar los archivos en
 ## 1. Descargar con filtros
 
 1. En la sección **Datos**, elija el tema (por ejemplo Productos).
-2. Aplique filtros: año, tipo de acceso, ciudad, institución, etc. El número total de registros aparece arriba de la tabla.
-3. Con el menú **Columnas** elija las que quiere ver y descargar; allí están también **Seleccionar todas** y **Quitar todas**. La clave del tema y el título van siempre.
-4. Pulse **Descargar CSV**. Si el archivo es grande, el visor le avisa cuántas filas y megabytes son y le pide **confirmar la descarga**.
+2. Aplique filtros. El número total de registros aparece arriba de la tabla. Los más usados en Productos:
+   - **Año de publicación** (no hay filtro por fecha exacta ni por DOI; el DOI es una columna que puede descargar).
+   - **Tipo de producto**: una lista fija (artículo de revista, tesis de pregrado, tesis de posgrado, capítulo de libro, libro, conjunto de datos y otros) más «Sin información».
+   - **Acceso abierto**: Dorado, Verde, Híbrido, Bronce, Diamante, Cerrado, Desconocido o Sin información.
+   - **Departamento y ciudad** de la institución de algún autor (ver [reglas de territorio y conteo](reglas_territorio_y_conteo.md)).
+   - **Institución, facultad, departamento o grupo**: escriba el nombre y elíjalo de la lista; hay un selector para Instituciones, otro para Facultades, otro para Departamentos y otro para Grupos. La casilla **Incluir grupos, facultades y departamentos** decide si se cuentan también las dependencias (ver más abajo).
+
+   Los conteos junto a cada opción incluyen siempre el grupo **Sin información**, para que la suma coincida con el total. No hay filtros por ID: la clave de cada registro viene en el archivo.
+3. Si quiere ordenar, pulse el **encabezado** de la columna: una vez para ascendente, otra para descendente y otra para quitar el orden. El archivo que descargue sale con el mismo orden.
+4. Con el menú **Columnas** elija las que quiere ver y descargar; allí están también **Seleccionar todas** y **Quitar todas**. La clave del tema y el título van siempre.
+5. Pulse **Descargar CSV**. Si el archivo es grande, el visor le avisa cuántas filas y megabytes son y le pide **confirmar la descarga**.
 
 El archivo se llama `impactu_<tema>_<filtros>_<fecha>.csv`, donde `<fecha>` es la fecha de corte de los datos.
 
@@ -46,7 +54,7 @@ Los demás temas tienen sus propias tablas relacionadas; el [diccionario](diccio
 
 ## 4. Ejemplo: productos de Medellín y sus autores
 
-Queremos los productos de un año cuyos autores están afiliados a instituciones de Medellín, con la lista de autores y las instituciones. Usamos un año porque **todo Medellín no cabe**: con la versión de los datos al 2026-11-20, Medellín suma más de 300.000 productos y más de 3,2 millones de filas de autores, por encima del tope de las tablas relacionadas (ver la sección 5). Con **2023** son unos 16.700 productos, 294.000 filas de autores y 354.000 de afiliaciones: caben y se cargan en Power Query o Power BI (las dos tablas relacionadas son más largas que lo que cabe cómodamente en una hoja).
+Queremos los productos de un año cuyos autores están afiliados a instituciones de Medellín, con la lista de autores y las instituciones. Usamos un año porque **todo Medellín no cabe**: con la versión de los datos al 2026-11-20, Medellín suma más de 300.000 productos y más de 3,2 millones de filas de autores, por encima del tope de 1.000.000 de filas por archivo (ver la sección 5). Con **2023** son unos 16.700 productos, 294.000 filas de autores y 354.000 de afiliaciones: caben en los topes, pero las dos tablas relacionadas se cargan mejor en Power Query o Power BI que en una hoja de Excel. **Cuando su filtro pasa del tope, divídalo por años** (por ejemplo, un año por descarga o tres años por descarga) y junte los archivos después en Power Query.
 
 **Paso 1 — Filtrar y descargar los productos.** En Productos, filtre **Ciudad de la institución de un autor = Medellín** y **Año de publicación = 2023** (desde 2023 hasta 2023). Descargue el archivo principal, que trae la columna `work_id`.
 
@@ -70,11 +78,13 @@ Queremos los productos de un año cuyos autores están afiliados a instituciones
 
 ## Filtrar por institución: con o sin dependencias
 
-Al filtrar Productos o Personas por **institución o grupo**, el visor incluye por defecto los **grupos, facultades y departamentos** de esa institución, igual que la cifra que muestra el perfil de ImpactU. La casilla **Incluir grupos, facultades y departamentos** viene marcada; si la desmarca, el filtro cuenta solo la **afiliación directa**. Por ejemplo, para la Universidad de Antioquia el filtro da unos 140.000 productos con dependencias y unos 129.000 solo con la afiliación directa.
+(Más explicación en [reglas de territorio y conteo](reglas_territorio_y_conteo.md).)
+
+Al filtrar Productos o Personas por **institución, facultad, departamento o grupo**, el visor incluye por defecto los **grupos, facultades y departamentos** de esa institución, igual que la cifra que muestra el perfil de ImpactU. La casilla **Incluir grupos, facultades y departamentos** viene marcada; si la desmarca, el filtro cuenta solo la **afiliación directa**. Por ejemplo, para la Universidad de Antioquia el filtro da unos 140.000 productos con dependencias y unos 129.000 solo con la afiliación directa.
 
 ## 5. Topes de descarga
 
-- Hay un **máximo de filas por descarga**; el visor le avisa el número exacto antes de descargar. Hoy es de 500.000 filas para el archivo principal y de 3.000.000 para una tabla relacionada, con un tamaño máximo cercano a 300 MB sin comprimir (estos valores pueden cambiar; el visor siempre muestra los vigentes). Si su filtro lo supera, agregue filtros (por ejemplo, por año) y descargue por partes.
+- Hay un **máximo de filas por descarga**; el visor le avisa el número exacto antes de descargar. Hoy es de **1.000.000 de filas por archivo** (principal o relacionada) y un tamaño máximo cercano a **300 MB** sin comprimir (estos valores pueden cambiar; el visor siempre muestra los vigentes). Si su filtro lo supera, agregue filtros —por ejemplo, un rango de años— y descargue por partes.
 - Las descargas grandes se limitan para que todos puedan usar el visor: **una descarga grande a la vez por persona** y un número reducido en total. Si hay otras en curso, el visor le dice cuántos segundos esperar.
 - Para lo demás, el visor limita la cantidad de consultas por minuto; si lo alcanza, espere unos segundos.
 
