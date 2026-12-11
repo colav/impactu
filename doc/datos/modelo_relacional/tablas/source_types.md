@@ -3,6 +3,7 @@
 Tipo de fuente (revista, repositorio, libro…).
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 484.253
 - **Clave:** `source_id`
 
 ## Columnas

@@ -3,6 +3,7 @@
 Tópicos de los productos que publica la fuente.
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 646.168
 - **Clave:** `source_id`
 
 ## Columnas

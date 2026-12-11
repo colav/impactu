@@ -24,7 +24,7 @@ Los datos de ImpactU se actualizan por **cargas**. Cada carga tiene una **fecha 
 | Fecha de corte | Fecha de publicación | Productos | Personas |
 |---|---|---|---|
 | 2026-11-20 | 2026-12-11 | 3.184.119 | 1.713.144 |
-| 2026-11-20 | 2026-12-07 | 3.184.119 | 1.713.144 |
+| 2026-11-20 | 2026-12-10 | 3.184.119 | 1.713.144 |
 
 ## Cambios entre versiones
 

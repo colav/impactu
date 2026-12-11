@@ -3,6 +3,7 @@
 Identificadores de la materia en otros sistemas.
 
 - **Entidad:** [Tópicos y materias](../er_topics.md)
+- **Registros en la versión vigente:** 195.078
 - **Clave:** `subject_id`
 
 ## Columnas

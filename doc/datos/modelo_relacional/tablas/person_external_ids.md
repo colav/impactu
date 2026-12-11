@@ -3,6 +3,7 @@
 Identificadores de la persona en otros sistemas (por ejemplo ORCID, OpenAlex o CvLAC). Solo salen las fuentes de identificadores públicos.
 
 - **Entidad:** [Personas](../er_person.md)
+- **Registros en la versión vigente:** 3.308.167
 - **Clave:** `person_id`
 
 ## Columnas

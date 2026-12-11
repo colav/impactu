@@ -3,6 +3,7 @@
 Licencias con las que la fuente publica sus contenidos.
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 27.300
 - **Clave:** `source_id`
 
 ## Columnas

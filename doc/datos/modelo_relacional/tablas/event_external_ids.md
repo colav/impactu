@@ -3,6 +3,7 @@
 Identificadores del evento en otros sistemas. Solo salen las fuentes públicas.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
+- **Registros en la versión vigente:** 612.310
 - **Clave:** `event_id`
 
 ## Columnas

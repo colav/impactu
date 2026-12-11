@@ -3,6 +3,7 @@
 Citas que recibe el producto en cada año.
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 2.057.736
 - **Clave:** `work_id`, `year` (en conjunto)
 
 ## Columnas

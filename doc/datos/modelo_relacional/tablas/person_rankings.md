@@ -3,6 +3,7 @@
 Clasificaciones de la persona (por ejemplo la categoría de investigador de Minciencias).
 
 - **Entidad:** [Personas](../er_person.md)
+- **Registros en la versión vigente:** 242.863
 - **Clave:** `person_id`
 
 ## Columnas

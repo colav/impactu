@@ -3,6 +3,7 @@
 Grupos de investigación a los que se asocia el producto.
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 1.443.272
 - **Clave:** `work_id`
 
 ## Columnas

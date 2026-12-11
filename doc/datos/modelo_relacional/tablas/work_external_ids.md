@@ -3,6 +3,7 @@
 Identificadores del producto en otros sistemas (DOI, identificador de OpenAlex, entre otros).
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 9.767.913
 - **Clave:** `work_id`
 
 ## Columnas
@@ -20,7 +21,7 @@ Identificadores del producto en otros sistemas (DOI, identificador de OpenAlex, 
 
 ## Qué se publica
 
-- Solo se publican identificadores de fuentes revisadas como públicas; la lista está en la descarga completa.
+- Solo se publican las filas cuya fuente es: `openalex`, `doi`, `mag`, `pmid`, `issn`, `isbn`, `ismn`, `dspace`, `scholar`, `minciencias`, `scienti`.
 - Las columnas marcadas «No se publica» no están en las descargas completas.
 
 [Volver a las tablas](README.md) · [Entidades](../er_general.md)

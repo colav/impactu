@@ -3,6 +3,7 @@
 Identificadores de la fuente en otros sistemas (por ejemplo ISSN).
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 925.945
 - **Clave:** `source_id`
 
 ## Columnas

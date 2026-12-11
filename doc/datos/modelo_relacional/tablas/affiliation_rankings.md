@@ -3,6 +3,7 @@
 Clasificaciones o reconocimientos de la institución o del grupo, con su vigencia.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
+- **Registros en la versión vigente:** 67.746
 - **Clave:** `affiliation_id`
 
 ## Columnas

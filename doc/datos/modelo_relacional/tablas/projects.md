@@ -3,6 +3,7 @@
 Proyectos de investigación: una fila por proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
+- **Registros en la versión vigente:** 651.168
 - **Clave:** `project_id`
 
 ## Columnas

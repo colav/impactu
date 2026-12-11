@@ -3,6 +3,7 @@
 Instituciones o grupos de cada autor en cada producto. Una fila por producto, autor e institución; un autor puede tener varias.
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 17.927.100
 - **Clave:** `work_id`, `position` (en conjunto)
 
 ## Columnas

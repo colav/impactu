@@ -3,6 +3,7 @@
 Tipo de evento según cada clasificación.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
+- **Registros en la versión vigente:** 612.310
 - **Clave:** `event_id`
 
 ## Columnas

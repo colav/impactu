@@ -3,6 +3,7 @@
 Clasificaciones del producto (por ejemplo la categoría de la revista en el momento de la medición).
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 6.016.900
 - **Clave:** `work_id`
 
 ## Columnas

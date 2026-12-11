@@ -3,6 +3,7 @@
 Títulos del producto (un producto puede tener varios, por idioma o fuente).
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 4.675.005
 - **Clave:** `work_id`
 
 ## Columnas

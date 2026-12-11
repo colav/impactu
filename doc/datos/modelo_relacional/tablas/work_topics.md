@@ -3,6 +3,7 @@
 Tópicos con los que se clasifica cada producto.
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 4.325.851
 - **Clave:** `work_id`
 
 ## Columnas

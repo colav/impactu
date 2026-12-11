@@ -33,6 +33,8 @@ Cada archivo se identifica con la clave `person_id`. Las columnas de la tabla de
 | `h5_index` | Índice H5 | número entero | Índice H calculado con los últimos cinco años. | `12` |
 | `primary_topic_id` | Tópico principal | identificador | Identificador del tópico principal de la clasificación temática. Sirve para unir con el tema Tópicos. |  |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
+| `initials` | Iniciales | texto | Iniciales del nombre. |  |
+| `primary_topic_score` | Puntaje del tópico principal | número decimal | Puntaje (entre 0 y 1) de la relación con el tópico principal. | `0.85` |
 
 ## Tabla relacionada: `impactu_personas_person_affiliations_<filtros>_<fecha>.csv`
 
@@ -46,6 +48,7 @@ Instituciones y grupos en los que ha estado la persona, con cargo y fechas.
 | `position` | Cargo | texto | Cargo o vínculo que tiene o tuvo la persona en la institución. | `1` |
 | `start_date` | Desde | fecha | Fecha de inicio del vínculo. | `2020-05-17` |
 | `end_date` | Hasta | fecha | Fecha de fin del vínculo. Vacía si sigue vigente o no se conoce. | `2020-05-17` |
+| `years` | Años con la afiliación | lista de valores | Años en los que la persona estuvo vinculada a la institución. | `(varios valores)` |
 
 ## Tabla relacionada: `impactu_personas_person_degrees_<filtros>_<fecha>.csv`
 

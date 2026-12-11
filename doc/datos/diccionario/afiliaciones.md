@@ -9,6 +9,7 @@ Cada archivo se identifica con la clave `affiliation_id`. Las columnas de la tab
 | Archivo | Qué contiene |
 |---|---|
 | `impactu_afiliaciones_<filtros>_<fecha>.csv` | Una fila por registro de «Instituciones y grupos». |
+| `impactu_afiliaciones_affiliation_names_<filtros>_<fecha>.csv` | Nombres de la institución en distintos idiomas y fuentes. Se une con el archivo principal por `affiliation_id`. |
 | `impactu_afiliaciones_affiliation_types_<filtros>_<fecha>.csv` | Tipo de institución según cada clasificación. Se une con el archivo principal por `affiliation_id`. |
 | `impactu_afiliaciones_affiliation_addresses_<filtros>_<fecha>.csv` | Ubicación de la institución. Una institución puede tener más de una dirección. Se une con el archivo principal por `affiliation_id`. |
 | `impactu_afiliaciones_affiliation_relations_<filtros>_<fecha>.csv` | Relaciones entre instituciones (por ejemplo, una facultad que pertenece a una universidad). Se une con el archivo principal por `affiliation_id`. |
@@ -33,6 +34,19 @@ Cada archivo se identifica con la clave `affiliation_id`. Las columnas de la tab
 | `h5_index` | Índice H5 | número entero | Índice H calculado con los últimos cinco años. | `12` |
 | `abbreviations` | Siglas | lista de valores | Siglas con las que se conoce. | `(varios valores)` |
 | `data_sources` | Fuentes de datos | lista de valores | Fuentes de datos que aportaron información a este registro. | `(varios valores)` |
+| `status_source` | Fuente del estado | texto | Fuente que informa el estado. |  |
+| `aliases` | Alias | lista de valores | Otros nombres con los que se conoce. | `(varios valores)` |
+
+## Tabla relacionada: `impactu_afiliaciones_affiliation_names_<filtros>_<fecha>.csv`
+
+Nombres de la institución en distintos idiomas y fuentes.
+
+| Columna | Etiqueta en el visor | Tipo | Descripción | Ejemplo |
+|---|---|---|---|---|
+| `affiliation_id` | ID ImpactU | identificador | Identificador ImpactU de la institución o el grupo. Sirve para unir con el tema Instituciones y grupos. Une con la columna affiliation_id del archivo principal. |  |
+| `name` | Nombre | texto | Nombre de la institución en ese idioma y fuente. |  |
+| `lang` | Idioma | texto | Idioma del texto, con el código de dos letras (es, en, pt…). | `es` |
+| `source` | Fuente | texto | Fuente de datos de la que viene este registro (por ejemplo OpenAlex, Minciencias o ORCID). |  |
 
 ## Tabla relacionada: `impactu_afiliaciones_affiliation_types_<filtros>_<fecha>.csv`
 
@@ -55,6 +69,10 @@ Ubicación de la institución. Una institución puede tener más de una direcci�
 | `state` | Departamento o estado | texto | Departamento, estado o provincia. |  |
 | `country` | País | texto | País. |  |
 | `country_code` | Código de país | texto | Código de dos letras del país. | `CO` |
+| `city_code` | Código de la ciudad | texto | Código de la ciudad. |  |
+| `state_code` | Código del departamento o estado | texto | Código del departamento, estado o provincia. |  |
+| `lat` | Latitud | número decimal | Latitud, en grados decimales. | `0.85` |
+| `lng` | Longitud | número decimal | Longitud, en grados decimales. | `0.85` |
 
 ## Tabla relacionada: `impactu_afiliaciones_affiliation_relations_<filtros>_<fecha>.csv`
 

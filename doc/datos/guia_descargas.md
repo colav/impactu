@@ -14,7 +14,7 @@ Cómo descargar datos de ImpactU con filtros, y cómo relacionar los archivos en
 
    Los conteos junto a cada opción incluyen siempre el grupo **Sin información**, para que la suma coincida con el total. No hay filtros por ID: la clave de cada registro viene en el archivo.
 3. Si quiere ordenar, pulse el **encabezado** de la columna: una vez para ascendente, otra para descendente y otra para quitar el orden. El archivo que descargue sale con el mismo orden.
-4. Con el menú **Columnas** elija las que quiere ver y descargar; allí están también **Seleccionar todas** y **Quitar todas**. La clave del tema y el título van siempre.
+4. Con el menú **Columnas** elija las que quiere ver y descargar; allí están también **Seleccionar todas** y **Quitar todas**. Al abrir un tema ya vienen marcadas **todas las columnas** del diccionario (quite las que no necesite). La clave del tema y el título van siempre.
 5. Pulse **Descargar CSV**. Si el archivo es grande, el visor le avisa cuántas filas y megabytes son y le pide **confirmar la descarga**.
 6. Para cargar la consulta en Excel o Power BI y mantenerla actualizada, pulse **Conectar con Excel o Power BI**: muestra todos los archivos de la consulta con sus direcciones, y los scripts para pegar (ver [Conectar Excel y Power BI](conectar_excel_power_bi.md)).
 
@@ -37,10 +37,12 @@ Un archivo principal tiene una fila por registro (por ejemplo, por producto). Lo
 | Afiliaciones de los autores | Una fila por producto, autor e institución | `work_id` (y `position` para saber el autor) |
 | Tipos | Tipo de producto en cada clasificación | `work_id` |
 | Tópicos | Tópicos del producto, con su puntaje, campo y dominio | `work_id` |
+| Títulos | Títulos del producto, uno por idioma o fuente | `work_id` |
+| Identificadores externos | Identificadores del producto en otros sistemas (DOI, OpenAlex, entre otros) | `work_id` |
 
 Si prefiere no descargar uno por uno, **Conectar con Excel o Power BI** lista todas las tablas de la consulta de una vez, con sus direcciones y, si alguna pasa del máximo, partida por años (ver [Conectar Excel y Power BI](conectar_excel_power_bi.md)).
 
-Los demás temas tienen sus propias tablas relacionadas; el [diccionario](diccionario/README.md) las lista. En la sección **Documentación** de la página principal de Datos, el botón **Diccionario de datos** descarga en un CSV todas las columnas de todos los temas; sus dos primeras líneas traen la licencia y una nota para relacionar los archivos. Títulos, nombres y resúmenes se ven en la ficha de cada registro pero no se descargan por separado.
+Los demás temas tienen sus propias tablas relacionadas; el [diccionario](diccionario/README.md) las lista. En la sección **Documentación** de la página principal de Datos, el botón **Diccionario de datos** descarga en un CSV todas las columnas de todos los temas; sus dos primeras líneas traen la licencia y una nota para relacionar los archivos. Los títulos, los nombres alternativos y los identificadores externos también se descargan como tablas relacionadas; los resúmenes se ven en la ficha de cada registro pero no se descargan por separado.
 
 ## 3. Abrir los archivos en Excel
 

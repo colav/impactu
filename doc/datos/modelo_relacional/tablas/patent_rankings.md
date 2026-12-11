@@ -3,6 +3,7 @@
 Clasificaciones de la patente.
 
 - **Entidad:** [Patentes](../er_patents.md)
+- **Registros en la versión vigente:** 14.738
 - **Clave:** `patent_id`
 
 ## Columnas

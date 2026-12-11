@@ -3,6 +3,7 @@
 Participaciones de investigadores en eventos: cada fila es una persona en un evento.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
+- **Registros en la versión vigente:** 306.155
 - **Clave:** `event_id`
 
 ## Columnas

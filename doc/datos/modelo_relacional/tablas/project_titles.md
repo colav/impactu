@@ -3,6 +3,7 @@
 Títulos del proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
+- **Registros en la versión vigente:** 666.168
 - **Clave:** `project_id`
 
 ## Columnas

@@ -3,6 +3,7 @@
 Identificadores del proyecto en otros sistemas (por ejemplo, código institucional). Solo salen las fuentes públicas.
 
 - **Entidad:** [Proyectos](../er_projects.md)
+- **Registros en la versión vigente:** 1.274.625
 - **Clave:** `project_id`
 
 ## Columnas

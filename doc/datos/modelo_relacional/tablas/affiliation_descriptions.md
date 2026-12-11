@@ -3,6 +3,7 @@
 Descripciones de la institución o del grupo (por ejemplo visión, objetivos o plan de trabajo).
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
+- **Registros en la versión vigente:** 37.094
 - **Clave:** `affiliation_id`
 
 ## Columnas

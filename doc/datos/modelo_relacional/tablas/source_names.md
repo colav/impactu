@@ -3,6 +3,7 @@
 Nombres de la fuente en distintos idiomas y fuentes.
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 453.159
 - **Clave:** `source_id`
 
 ## Columnas

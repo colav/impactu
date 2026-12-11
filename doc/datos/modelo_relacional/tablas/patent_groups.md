@@ -3,6 +3,7 @@
 Grupos de investigación a los que se asocia la patente.
 
 - **Entidad:** [Patentes](../er_patents.md)
+- **Registros en la versión vigente:** 4.611
 - **Clave:** `patent_id`
 
 ## Columnas

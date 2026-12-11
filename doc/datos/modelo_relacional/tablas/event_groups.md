@@ -3,6 +3,7 @@
 Grupos de investigación a los que se asocia el evento.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
+- **Registros en la versión vigente:** 306.155
 - **Clave:** `event_id`
 
 ## Columnas

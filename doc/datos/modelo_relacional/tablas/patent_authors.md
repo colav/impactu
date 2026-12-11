@@ -3,6 +3,7 @@
 Inventores de cada patente.
 
 - **Entidad:** [Patentes](../er_patents.md)
+- **Registros en la versión vigente:** 6.113
 - **Clave:** `patent_id`, `position` (en conjunto)
 
 ## Columnas

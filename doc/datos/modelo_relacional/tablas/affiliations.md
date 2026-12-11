@@ -3,6 +3,7 @@
 Instituciones, grupos de investigación, facultades y departamentos: una fila por unidad.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
+- **Registros en la versión vigente:** 58.588
 - **Clave:** `affiliation_id`
 
 ## Columnas

@@ -3,6 +3,7 @@
 Referencias bibliográficas que cita el producto.
 
 - **Entidad:** [Productos](../er_works.md)
+- **Registros en la versión vigente:** 16.021.701
 - **Clave:** `work_id`
 
 ## Columnas

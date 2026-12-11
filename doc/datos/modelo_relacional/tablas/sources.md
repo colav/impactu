@@ -3,6 +3,7 @@
 Revistas, repositorios y demás fuentes de publicación: una fila por fuente.
 
 - **Entidad:** [Fuentes](../er_sources.md)
+- **Registros en la versión vigente:** 361.603
 - **Clave:** `source_id`
 
 ## Columnas

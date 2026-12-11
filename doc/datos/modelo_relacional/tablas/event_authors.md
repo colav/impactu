@@ -3,6 +3,7 @@
 Participantes del evento.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
+- **Registros en la versión vigente:** 305.636
 - **Clave:** `event_id`, `position` (en conjunto)
 
 ## Columnas

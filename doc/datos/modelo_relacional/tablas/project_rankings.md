@@ -3,6 +3,7 @@
 Clasificaciones del proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
+- **Registros en la versión vigente:** 576.051
 - **Clave:** `project_id`
 
 ## Columnas

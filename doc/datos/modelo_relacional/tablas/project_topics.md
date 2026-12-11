@@ -3,6 +3,7 @@
 Tópicos con los que se clasifica el proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
+- **Registros en la versión vigente:** 862.386
 - **Clave:** `project_id`
 
 ## Columnas
