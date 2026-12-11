@@ -3,7 +3,6 @@
 Nombres de la institución en distintos idiomas y fuentes.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 455.421
 - **Clave:** `affiliation_id`
 
 ## Columnas

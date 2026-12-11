@@ -3,7 +3,6 @@
 Derechos o licencia de uso del producto.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 3.945.222
 - **Clave:** `work_id`
 
 ## Columnas

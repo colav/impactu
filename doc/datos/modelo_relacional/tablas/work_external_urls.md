@@ -3,7 +3,6 @@
 Enlaces del producto (página en la fuente, repositorio, texto completo).
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 4.102.972
 - **Clave:** `work_id`
 
 ## Columnas

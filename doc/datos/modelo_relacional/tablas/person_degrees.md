@@ -3,7 +3,6 @@
 Formación académica de la persona.
 
 - **Entidad:** [Personas](../er_person.md)
-- **Registros en la versión vigente:** 808.082
 - **Clave:** `person_id`
 
 ## Columnas

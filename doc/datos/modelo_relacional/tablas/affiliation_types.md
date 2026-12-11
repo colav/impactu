@@ -3,7 +3,6 @@
 Tipo de institución según cada clasificación.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 120.082
 - **Clave:** `affiliation_id`
 
 ## Columnas

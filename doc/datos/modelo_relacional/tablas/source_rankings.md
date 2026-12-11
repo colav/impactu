@@ -3,7 +3,6 @@
 Clasificaciones de la fuente en índices como Scimago o Publindex, por categoría y período.
 
 - **Entidad:** [Fuentes](../er_sources.md)
-- **Registros en la versión vigente:** 4.269.194
 - **Clave:** `source_id`
 
 ## Columnas

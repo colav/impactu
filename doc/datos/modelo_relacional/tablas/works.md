@@ -3,7 +3,6 @@
 Productos de investigación: una fila por producto.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 3.184.119
 - **Clave:** `work_id`
 
 ## Columnas
@@ -46,6 +45,7 @@ Productos de investigación: una fila por producto.
 | `keywords` | lista de valores | no | Palabras clave. | Sí |
 | `data_sources` | lista de valores | no | Fuentes de datos que aportaron información a este registro. | Sí |
 | `updated_at` | fecha y hora | sí | Fecha y hora de la última actualización del registro en ImpactU. | Sí |
+| `impactu_type` | texto | sí | Tipo de producto según la clasificación de ImpactU (por ejemplo artículo de revista, libro o tesis de posgrado). Queda vacío cuando el producto no tiene tipo. | Sí |
 
 ## Relaciones
 

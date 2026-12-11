@@ -3,7 +3,6 @@
 Identificadores de la institución en otros sistemas (por ejemplo ROR o código de grupo). Solo salen los identificadores públicos.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 226.315
 - **Clave:** `affiliation_id`
 
 ## Columnas

@@ -3,7 +3,6 @@
 Ubicación de la institución. Una institución puede tener más de una dirección.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 60.671
 - **Clave:** `affiliation_id`
 
 ## Columnas

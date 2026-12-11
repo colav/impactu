@@ -3,7 +3,6 @@
 Clasificaciones del evento.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
-- **Registros en la versión vigente:** 918.465
 - **Clave:** `event_id`
 
 ## Columnas

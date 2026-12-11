@@ -3,7 +3,6 @@
 Solicitantes de la patente (personas u organizaciones que la solicitan).
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 6.544
 - **Clave:** `patent_id`, `position` (en conjunto)
 
 ## Columnas

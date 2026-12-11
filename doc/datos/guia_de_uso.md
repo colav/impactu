@@ -20,7 +20,7 @@ Pasos cortos para las preguntas más frecuentes. Para el detalle de cada botón 
 ## 3. Filtrar por tipo y por año
 
 1. En **Año de publicación** deje el rango que le interesa. Evite los extremos: hay años atípicos (por ejemplo 1800 o 2027).
-2. En **Tipo de producto** marque uno o varios tipos. Los productos «Sin información» (cerca de una cuarta parte) quedan fuera si marca tipos concretos.
+2. En **Tipo de producto** marque uno o varios tipos; junto a cada uno el visor muestra cuántos productos hay. Los productos «Sin información» (cerca de una cuarta parte) quedan fuera si marca tipos concretos.
 3. Para ver solo acceso abierto, use el filtro **Acceso abierto** (Dorado, Verde, Híbrido, Bronce o Diamante) y tenga presente que solo un tercio de los productos tiene ese dato.
 
 ## 4. Tener los autores de esos productos
@@ -30,12 +30,16 @@ Pasos cortos para las preguntas más frecuentes. Para el detalle de cada botón 
 
 ## 5. Relacionar las tablas en Excel
 
+> Para cargar todas las tablas de una consulta de una vez y actualizarlas con cada versión nueva, use **Conectar con Excel o Power BI** y siga [Conectar Excel y Power BI](conectar_excel_power_bi.md). Lo que sigue sirve para archivos que ya descargó.
+
 1. Abra el CSV de productos y el de autores (si su Excel está en español, descárguelos con la casilla **Para Excel en español (punto y coma)**).
 2. En la pestaña **Datos** elija **Obtener datos** y cargue cada archivo con **Desde un archivo de texto o CSV**.
 3. Con **Combinar consultas** (o con **BUSCARV**/**XLOOKUP** en hojas pequeñas), una las tablas por `work_id`.
 4. Recuerde que Excel admite 1.048.576 filas por hoja; si el archivo es mayor, cárguelo al **modelo de datos** y use tablas dinámicas.
 
 ## 6. Relacionar las tablas en Power BI
+
+> Con **Conectar con Excel o Power BI** no necesita descargar: Power BI lee las direcciones y se actualiza solo ([guía](conectar_excel_power_bi.md)).
 
 1. Con **Obtener datos → Texto/CSV** cargue cada archivo.
 2. En la vista **Modelo** relacione las tablas por la clave (`work_id`, `person_id`, `affiliation_id`…): del archivo principal (uno) a las tablas relacionadas (varios).

@@ -3,7 +3,6 @@
 Resumen del producto, cuando existe.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 2.283.264
 - **Clave:** `work_id`
 
 ## Columnas

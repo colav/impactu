@@ -43,6 +43,7 @@ erDiagram
         list keywords
         list data_sources
         datetime updated_at
+        string impactu_type
     }
     work_abstracts {
         string work_id PK

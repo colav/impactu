@@ -3,7 +3,6 @@
 Relaciones entre instituciones (por ejemplo, una facultad que pertenece a una universidad).
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 11.700
 - **Clave:** `affiliation_id`
 
 ## Columnas

@@ -3,7 +3,6 @@
 Tipo de patente según cada clasificación.
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 19.643
 - **Clave:** `patent_id`
 
 ## Columnas

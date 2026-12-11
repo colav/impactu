@@ -3,7 +3,6 @@
 Enlaces de la institución (por ejemplo su página web).
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 243.202
 - **Clave:** `affiliation_id`
 
 ## Columnas

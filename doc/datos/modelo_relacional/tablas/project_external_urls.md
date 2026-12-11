@@ -3,7 +3,6 @@
 Enlaces del proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
-- **Registros en la versión vigente:** 1.000.449
 - **Clave:** `project_id`
 
 ## Columnas

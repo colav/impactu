@@ -3,7 +3,6 @@
 Instituciones o grupos de cada participante del proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
-- **Registros en la versión vigente:** 22.290
 - **Clave:** `project_id`, `position` (en conjunto)
 
 ## Columnas

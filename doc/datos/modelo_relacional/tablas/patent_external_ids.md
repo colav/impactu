@@ -3,7 +3,6 @@
 Identificadores de la patente en otros sistemas. Solo salen las fuentes públicas.
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 21.773
 - **Clave:** `patent_id`
 
 ## Columnas

@@ -3,7 +3,6 @@
 Personas (investigadores y autores): una fila por persona.
 
 - **Entidad:** [Personas](../er_person.md)
-- **Registros en la versión vigente:** 1.713.144
 - **Clave:** `person_id`
 
 ## Columnas

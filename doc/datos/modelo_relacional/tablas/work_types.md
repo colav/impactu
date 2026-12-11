@@ -3,7 +3,6 @@
 Tipo de producto según cada clasificación (por ejemplo artículo, libro o capítulo).
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 14.345.251
 - **Clave:** `work_id`
 
 ## Columnas

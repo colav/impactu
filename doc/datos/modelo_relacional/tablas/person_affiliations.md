@@ -3,7 +3,6 @@
 Instituciones y grupos en los que ha estado la persona, con cargo y fechas.
 
 - **Entidad:** [Personas](../er_person.md)
-- **Registros en la versión vigente:** 2.028.310
 - **Clave:** `person_id`
 
 ## Columnas

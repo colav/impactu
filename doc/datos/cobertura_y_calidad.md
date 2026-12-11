@@ -92,6 +92,8 @@ Los **tópicos** y los **eventos** tienen completos sus datos principales; los e
 
 ## Tipos de producto
 
+Es la clasificación de ImpactU (columna `impactu_type`, «Tipo de producto» en el visor). Cifras de la carga publicada el 2026-12-11 (corte 2026-11-20); el visor y la API (`conteos?by=impactu_type`) las muestran siempre al día.
+
 | Tipo | Productos | % |
 |---|---|---|
 | Artículo de revista | 932.650 | 29,3 % |

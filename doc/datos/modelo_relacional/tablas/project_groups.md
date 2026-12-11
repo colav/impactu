@@ -3,7 +3,6 @@
 Grupos de investigación a los que pertenece el proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
-- **Registros en la versión vigente:** 336.809
 - **Clave:** `project_id`
 
 ## Columnas

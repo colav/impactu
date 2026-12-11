@@ -3,7 +3,6 @@
 Enlaces de la fuente (por ejemplo su sitio web).
 
 - **Entidad:** [Fuentes](../er_sources.md)
-- **Registros en la versión vigente:** 183.976
 - **Clave:** `source_id`
 
 ## Columnas

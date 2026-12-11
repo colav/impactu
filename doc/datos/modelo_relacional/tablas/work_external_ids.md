@@ -3,7 +3,6 @@
 Identificadores del producto en otros sistemas (DOI, identificador de OpenAlex, entre otros).
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 9.983.665
 - **Clave:** `work_id`
 
 ## Columnas

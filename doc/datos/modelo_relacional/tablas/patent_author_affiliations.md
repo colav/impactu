@@ -3,7 +3,6 @@
 Instituciones o grupos de cada inventor.
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 3.454
 - **Clave:** `patent_id`, `position` (en conjunto)
 
 ## Columnas

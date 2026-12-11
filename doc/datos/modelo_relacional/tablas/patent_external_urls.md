@@ -3,7 +3,6 @@
 Enlaces de la patente.
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 10.944
 - **Clave:** `patent_id`
 
 ## Columnas

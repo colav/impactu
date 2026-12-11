@@ -3,7 +3,6 @@
 Autores de cada producto, en el orden en que aparecen. Una fila por producto y autor.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 17.268.667
 - **Clave:** `work_id`, `position` (en conjunto)
 
 ## Columnas

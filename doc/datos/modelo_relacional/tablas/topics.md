@@ -3,7 +3,6 @@
 Jerarquía de tópicos: dominio, campo, subcampo y tópico.
 
 - **Entidad:** [Tópicos y materias](../er_topics.md)
-- **Registros en la versión vigente:** 4.413
 - **Clave:** `topic_id`
 
 ## Columnas

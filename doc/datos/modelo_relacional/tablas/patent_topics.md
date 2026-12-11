@@ -3,7 +3,6 @@
 Tópicos con los que se clasifica la patente.
 
 - **Entidad:** [Patentes](../er_patents.md)
-- **Registros en la versión vigente:** 7.917
 - **Clave:** `patent_id`
 
 ## Columnas

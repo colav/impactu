@@ -1,13 +1,13 @@
 # Guía de descargas
 
-Cómo descargar datos de ImpactU con filtros, y cómo relacionar los archivos en Excel y Power BI.
+Cómo descargar datos de ImpactU con filtros, y cómo relacionar los archivos en Excel y Power BI. Si quiere que Excel o Power BI **se actualicen solos** con cada versión nueva de los datos, vea la guía [Conectar Excel y Power BI](conectar_excel_power_bi.md).
 
 ## 1. Descargar con filtros
 
 1. En la sección **Datos**, elija el tema (por ejemplo Productos).
 2. Aplique filtros. El número total de registros aparece arriba de la tabla. Los más usados en Productos:
    - **Año de publicación** (no hay filtro por fecha exacta ni por DOI; el DOI es una columna que puede descargar).
-   - **Tipo de producto**: una lista fija (artículo de revista, tesis de pregrado, tesis de posgrado, capítulo de libro, libro, conjunto de datos y otros) más «Sin información».
+   - **Tipo de producto**: la clasificación de ImpactU (columna `impactu_type`), con 25 tipos —artículo de revista, tesis de pregrado, tesis de posgrado, capítulo de libro, libro, conjunto de datos y otros— más «Sin información». Junto a cada tipo el visor muestra cuántos productos tiene; cerca de una cuarta parte no tiene tipo (ver [cobertura y calidad](cobertura_y_calidad.md)).
    - **Acceso abierto**: Dorado, Verde, Híbrido, Bronce, Diamante, Cerrado, Desconocido o Sin información.
    - **Departamento y ciudad** de la institución de algún autor (ver [reglas de territorio y conteo](reglas_territorio_y_conteo.md)).
    - **Institución, facultad, departamento o grupo**: escriba el nombre y elíjalo de la lista; hay un selector para Instituciones, otro para Facultades, otro para Departamentos y otro para Grupos. La casilla **Incluir grupos, facultades y departamentos** decide si se cuentan también las dependencias (ver más abajo).
@@ -16,6 +16,7 @@ Cómo descargar datos de ImpactU con filtros, y cómo relacionar los archivos en
 3. Si quiere ordenar, pulse el **encabezado** de la columna: una vez para ascendente, otra para descendente y otra para quitar el orden. El archivo que descargue sale con el mismo orden.
 4. Con el menú **Columnas** elija las que quiere ver y descargar; allí están también **Seleccionar todas** y **Quitar todas**. La clave del tema y el título van siempre.
 5. Pulse **Descargar CSV**. Si el archivo es grande, el visor le avisa cuántas filas y megabytes son y le pide **confirmar la descarga**.
+6. Para cargar la consulta en Excel o Power BI y mantenerla actualizada, pulse **Conectar con Excel o Power BI**: muestra todos los archivos de la consulta con sus direcciones, y los scripts para pegar (ver [Conectar Excel y Power BI](conectar_excel_power_bi.md)).
 
 El archivo se llama `impactu_<tema>_<filtros>_<fecha>.csv`, donde `<fecha>` es la fecha de corte de los datos.
 
@@ -37,6 +38,8 @@ Un archivo principal tiene una fila por registro (por ejemplo, por producto). Lo
 | Tipos | Tipo de producto en cada clasificación | `work_id` |
 | Tópicos | Tópicos del producto, con su puntaje, campo y dominio | `work_id` |
 
+Si prefiere no descargar uno por uno, **Conectar con Excel o Power BI** lista todas las tablas de la consulta de una vez, con sus direcciones y, si alguna pasa del máximo, partida por años (ver [Conectar Excel y Power BI](conectar_excel_power_bi.md)).
+
 Los demás temas tienen sus propias tablas relacionadas; el [diccionario](diccionario/README.md) las lista. En la sección **Documentación** de la página principal de Datos, el botón **Diccionario de datos** descarga en un CSV todas las columnas de todos los temas; sus dos primeras líneas traen la licencia y una nota para relacionar los archivos. Títulos, nombres y resúmenes se ven en la ficha de cada registro pero no se descargan por separado.
 
 ## 3. Abrir los archivos en Excel
@@ -54,7 +57,7 @@ Los demás temas tienen sus propias tablas relacionadas; el [diccionario](diccio
 
 ## 4. Ejemplo: productos de Medellín y sus autores
 
-Queremos los productos de un año cuyos autores están afiliados a instituciones de Medellín, con la lista de autores y las instituciones. Usamos un año porque **todo Medellín no cabe**: con la versión de los datos al 2026-11-20, Medellín suma más de 300.000 productos y más de 3,2 millones de filas de autores, por encima del tope de 1.000.000 de filas por archivo (ver la sección 5). Con **2023** son unos 16.700 productos, 294.000 filas de autores y 354.000 de afiliaciones: caben en los topes, pero las dos tablas relacionadas se cargan mejor en Power Query o Power BI que en una hoja de Excel. **Cuando su filtro pasa del tope, divídalo por años** (por ejemplo, un año por descarga o tres años por descarga) y junte los archivos después en Power Query.
+Queremos los productos de un año cuyos autores están afiliados a instituciones de Medellín, con la lista de autores y las instituciones. Usamos un año porque **todo Medellín no cabe en una hoja de Excel**: con la versión de los datos al 2026-11-20, Medellín suma más de 300.000 productos y más de 3,2 millones de filas de autores, y una hoja admite 1.048.576. Con **2023** son unos 16.700 productos, 294.000 filas de autores y 354.000 de afiliaciones: las dos tablas relacionadas se cargan mejor en Power Query o Power BI que en una hoja de Excel. **Cuando su filtro pasa del máximo por archivo, divídalo por años** (por ejemplo, un año por descarga o tres años por descarga) y junte los archivos después en Power Query. Para un rango largo, como 2016–2026, es más cómodo **Conectar con Excel o Power BI**, que arma las partes por usted: ese ejemplo, completo, está en [Conectar Excel y Power BI](conectar_excel_power_bi.md).
 
 **Paso 1 — Filtrar y descargar los productos.** En Productos, filtre **Ciudad de la institución de un autor = Medellín** y **Año de publicación = 2023** (desde 2023 hasta 2023). Descargue el archivo principal, que trae la columna `work_id`.
 
@@ -84,9 +87,10 @@ Al filtrar Productos o Personas por **institución, facultad, departamento o gru
 
 ## 5. Topes de descarga
 
-- Hay un **máximo de filas por descarga**; el visor le avisa el número exacto antes de descargar. Hoy es de **1.000.000 de filas por archivo** (principal o relacionada) y un tamaño máximo cercano a **300 MB** sin comprimir (estos valores pueden cambiar; el visor siempre muestra los vigentes). Si su filtro lo supera, agregue filtros —por ejemplo, un rango de años— y descargue por partes.
-- Las descargas grandes se limitan para que todos puedan usar el visor: **una descarga grande a la vez por persona** y un número reducido en total. Si hay otras en curso, el visor le dice cuántos segundos esperar.
+- Hay un **máximo de filas por descarga**; el visor le avisa el número exacto antes de descargar. Hoy es de **5.000.000 de filas por archivo** (principal o relacionada) y un tamaño máximo de **400 MB** sin comprimir (estos valores pueden cambiar; el visor siempre muestra los vigentes). Si su filtro lo supera, agregue filtros —por ejemplo, un rango de años— y descargue por partes, o use **Conectar con Excel o Power BI**, que parte por años las tablas que no caben.
+- Las descargas grandes (más de 10.000 filas) se limitan para que todos puedan usar el visor: **una a la vez por persona** y dos en total. Si no hay cupo, ImpactU **lo hace esperar hasta 2 minutos**: el visor muestra la cuenta regresiva y reintenta. Si pasa ese tiempo, o si hay demasiadas descargas en espera, aparece un aviso de que hay otras descargas en curso: espere unos minutos y vuelva a intentarlo.
 - Para lo demás, el visor limita la cantidad de consultas por minuto; si lo alcanza, espere unos segundos.
+- Si carga varias tablas en Power BI o Excel y alguna falla o tarda, vea «Si una tabla tarda o falla» en [Conectar Excel y Power BI](conectar_excel_power_bi.md#5-si-una-tabla-tarda-o-falla).
 
 ## 6. Consejos
 

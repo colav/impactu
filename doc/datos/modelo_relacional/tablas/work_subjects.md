@@ -3,7 +3,6 @@
 Materias con las que se clasifica el producto.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 11.322.152
 - **Clave:** `work_id`
 
 ## Columnas

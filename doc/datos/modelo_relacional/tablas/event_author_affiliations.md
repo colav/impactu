@@ -3,7 +3,6 @@
 Instituciones o grupos de cada participante.
 
 - **Entidad:** [Eventos (participaciones)](../er_events.md)
-- **Registros en la versión vigente:** 665.840
 - **Clave:** `event_id`, `position` (en conjunto)
 
 ## Columnas

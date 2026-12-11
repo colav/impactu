@@ -3,7 +3,6 @@
 Materias de referencia (vocabulario de clasificación). Tabla de referencia sin datos personales.
 
 - **Entidad:** [Tópicos y materias](../er_topics.md)
-- **Registros en la versión vigente:** 65.026
 - **Clave:** `subject_id`
 
 ## Columnas

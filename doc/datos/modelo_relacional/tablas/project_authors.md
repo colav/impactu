@@ -3,7 +3,6 @@
 Participantes de cada proyecto.
 
 - **Entidad:** [Proyectos](../er_projects.md)
-- **Registros en la versión vigente:** 696.705
 - **Clave:** `project_id`, `position` (en conjunto)
 
 ## Columnas

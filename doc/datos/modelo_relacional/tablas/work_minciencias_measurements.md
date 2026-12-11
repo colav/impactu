@@ -3,7 +3,6 @@
 Resultados de la medición de grupos e investigadores de Minciencias para el producto: convocatoria, tipología y categoría.
 
 - **Entidad:** [Productos](../er_works.md)
-- **Registros en la versión vigente:** 2.180.957
 - **Clave:** `work_id`
 
 ## Columnas

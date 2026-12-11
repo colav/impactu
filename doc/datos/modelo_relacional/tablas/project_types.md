@@ -3,7 +3,6 @@
 Tipo de proyecto según cada clasificación.
 
 - **Entidad:** [Proyectos](../er_projects.md)
-- **Registros en la versión vigente:** 1.532.108
 - **Clave:** `project_id`
 
 ## Columnas

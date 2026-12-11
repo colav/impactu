@@ -3,7 +3,6 @@
 Materias con las que se clasifica la institución o el grupo.
 
 - **Entidad:** [Instituciones y grupos](../er_affiliations.md)
-- **Registros en la versión vigente:** 70.030
 - **Clave:** `affiliation_id`
 
 ## Columnas

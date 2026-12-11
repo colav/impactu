@@ -3,7 +3,6 @@
 Materias con las que se clasifica la fuente.
 
 - **Entidad:** [Fuentes](../er_sources.md)
-- **Registros en la versión vigente:** 223.920
 - **Clave:** `source_id`
 
 ## Columnas
